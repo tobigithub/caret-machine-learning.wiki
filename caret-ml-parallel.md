@@ -1,13 +1,13 @@
-Calling caret in parallel mode is very easy. The training function in caret automatically provides the functionality. The only user task is to register a parallel backend and to make sure to un-register it after training. See also my [R-parallel WIKI](https://github.com/tobigithub/R-parallel/wiki) to see the different parallel backends for R. 
+Calling caret in parallel mode is extremely easy. The training function in caret automatically provides the functionality. The only user task is to register a parallel backend and to make sure to un-register it after training. See also my [R-parallel WIKI](https://github.com/tobigithub/R-parallel/wiki) to see the different parallel backends for R. Once the sequential code is validated and running all calculations should be carried out in parallel. To make sure its using all CPU power use Ctr-Alt-Del under Windows or "Activity Monitor" in Mac Spotlight or "System monitor" under LINUX.
 
-**Sequential code ** (one CPU core):
+**Sequential code** (one CPU core):
 ```R
 # train caret regression with one CPU
 require(caret); data(BloodBrain); 
 fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 ```
 
-**Parallel code **register 4 cores (no worries if you only have 4) and train in parallel
+**Parallel code** register 4 cores (no worries if you only have 4) and train in parallel
 ```R
 # train caret regression with 4 CPUs
 library(doParallel); cl <- makeCluster(4); registerDoParallel(cl) 
@@ -15,7 +15,7 @@ library(doParallel); cl <- makeCluster(4); registerDoParallel(cl)
   fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 stopCluster(cl); registerDoSEQ();
 ```
-In both cases we will get the result similar to that, similar because no seed was set, hence the RMSE may change slightly. To explain the above example: **First** register parallel backend, **second** run the caret train function and **third** un-register the parallel backend.
+In both cases we will get the same result if a seed was set. To explain the above example: **First** register parallel backend, **second** run the caret train function and **third** un-register the parallel backend. There is of course a certain [overhead] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Snippets) for setting-up parallel functions its usually a few seconds
 
 ```R
 >   fit1 <- train(bbbDescr, logBBB, "knn"); fit1
@@ -42,3 +42,12 @@ Final words: Many of the older caret examples use doMC. That is quite frustratin
 
 ---
 
+**Additional material**: 
+
+* [R parallel] (https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
+* [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
+**Source code**: 
+
+*  [caret-parallel-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-parallel)
+
+----
