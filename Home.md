@@ -1,4 +1,4 @@
-This R repository [https://github.com/tobigithub/caret-machine-learning/](https://github.com/tobigithub/caret-machine-learning/wiki) collects practical working examples for many of the 200 classifications and regression models in caret and is geared towards practitioners. Example contributions from different fields are highly welcome.
+This R repository [https://github.com/tobigithub/caret-machine-learning/](https://github.com/tobigithub/caret-machine-learning/wiki) collects practical working examples for many of the 200 classifications and regression models from [https://github.com/topepo/caret](R caret) and is geared towards practitioners. Example contributions from different fields are highly welcome.
 
 *  caret-ML [Overview] (https://)
 *  caret-ML [Setups] (https://)
