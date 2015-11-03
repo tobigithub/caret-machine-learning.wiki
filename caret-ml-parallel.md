@@ -46,6 +46,7 @@ Final words: Many of the older caret examples use doMC. That is quite frustratin
 
 * [R parallel] (https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
 * [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
+
 **Source code**: 
 
 *  [caret-parallel-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-parallel)
