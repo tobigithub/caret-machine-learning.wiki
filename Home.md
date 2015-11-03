@@ -5,6 +5,7 @@ This R repository [https://github.com/tobigithub/caret-machine-learning/](https:
 *  caret-ML [Benchmarks] (https://)
 *  caret-ML [Examples] (https://)
 *  caret-ML [Snippets] (https://)
+*  caret-ML [Parallel] (https://)
 *  caret-ML [Errors] (https://)
 *  caret-ML [Links and blogs] (https://)
 
