@@ -10,3 +10,4 @@ This R repository [https://github.com/tobigithub/caret-machine-learning/](https:
 
  
 ![ac-800px](https://cloud.githubusercontent.com/assets/2569565/10918958/1c3e568c-821d-11e5-8e85-31c2ee395199.png)
+[Figure: ChrisDesign](https://openclipart.org/detail/4778/carrot)
