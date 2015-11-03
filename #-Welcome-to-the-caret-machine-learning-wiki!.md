@@ -1,4 +1,4 @@
-# Welcome to the caret-machine-learning wiki!
+
 
 The caret machine learning (ML) package [(WIKI)](http://topepo.github.io/caret/index.html) covers around 200 classification and regression algorithms. Additional support for caret is given at the website [appliedpredictivemodeling.com] (http://appliedpredictivemodeling.com/) and the excellent book by  Max Kuhn and Kjell Johnson [ISBN: 978-1-4614-6848-6](http://link.springer.com/book/10.1007/978-1-4614-6849-3). 
 
