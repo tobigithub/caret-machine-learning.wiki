@@ -43,6 +43,8 @@ Final words: Many of the older caret examples use doMC. That is quite frustratin
 ---
 The advantage of parallel code is extreme, in many cases the scaling is linear, so what takes one hour on a single CPU is finished in 2 minutes with a 32-CPU setup. Running parallel code requires lots of memory, some packages allocate up to 4 GByte per parallel client, hence 32 CPUs would require 4x32 = 128 GByte RAM. That is normal for a workstation, but maybe problematic for home computers.
 
+![caret-cubist-train-parallel](https://cloud.githubusercontent.com/assets/2569565/10926311/ddceea6e-824a-11e5-96ad-1b64d1cc9ae4.png)
+
 
 ---
 
