@@ -72,6 +72,33 @@ stopCluster(cl); registerDoSEQ();
 # user  system elapsed 
 # 2.00    0.03   44.68 
 ```
+---
+We can also invoke functions that automatically detect CPU cores and threads of the system, that becomes handy when the code is shared between multiple systems. Here we can use the functionalities of the different parallel packages. It is important to remember to always clean-up after parallel processing and to make sure that no rscript.exe zombies are still lingering around. See the R-parallel WIKI how to remove those.
+
+```R
+require(caret)
+data(BloodBrain)
+set.seed(123)
+
+# Library parallel() is a native R library, no CRAN required
+library(parallel)
+nCores <- detectCores(logical = FALSE)
+nThreads <- detectCores(logical = TRUE)
+cat("CPU with",nCores,"cores and",nThreads,"threads detected.\n")
+
+# load the doParallel/doSNOW library for caret cluster use
+library(doParallel)
+cl <- makeCluster(nThreads)
+registerDoParallel(cl)
+
+# random forest regression
+fit1 <- train(bbbDescr, logBBB, "rf")
+fit1; 
+
+stopCluster(cl)
+registerDoSEQ()
+### END
+````
 
 ---
 
