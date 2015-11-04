@@ -2,7 +2,7 @@ The R [**caret** package](https://github.com/topepo/caret) is a wrapper for almo
 
 ![caret-machine-learning-overview](https://cloud.githubusercontent.com/assets/2569565/10949964/64c8f31c-82ea-11e5-9c6c-1689fd9f19e6.PNG)
 
-Every week new ML methods are integrated, there is no discrimination, fast/slow, if there is a model it will eventually find its way into caret. Of course the user could also integrate own methods. The list below shown in the horrible GitHub MarkDown Table (words cut off, no sorting, big clumsy font) is from version 6.058 around 2015. We can of course also programmatically obtain the list which is discussed in the caret setup chapter.
+Every week new ML methods are integrated, there is no discrimination, fast/slow, if there is a model it will eventually find its way into caret. Of course the user could also integrate own methods. The list below shown in the table with call 206 caret models from version 6.058 around 2015. We can of course also programmatically obtain the list which is discussed in the caret setup chapter.
  
 ---
 **Current 206 models covered in caret (v 6.0-58)**
