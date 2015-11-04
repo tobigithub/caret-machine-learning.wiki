@@ -7,7 +7,7 @@ The [caret machine learning](https://github.com/tobigithub/caret-machine-learnin
 *  caret-ML [Snippets (na)] (https://github.com/tobigithub/caret-machine-learning/wiki/)
 *  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
 *  caret-ML [Errors (na)] (https://github.com/tobigithub/caret-machine-learning/wiki/)
-*  caret-ML [Links and blogs (na)] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-overview)
+*  caret-ML [Links and Blogs (na)] (https://github.com/tobigithub/caret-machine-learning/wiki/)
 
  
 ![ac-800px](https://cloud.githubusercontent.com/assets/2569565/10918958/1c3e568c-821d-11e5-8e85-31c2ee395199.png)
