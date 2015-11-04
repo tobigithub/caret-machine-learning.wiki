@@ -45,6 +45,29 @@ The advantage of parallel code is extreme, in many cases the scaling is linear, 
 
 ![caret-cubist-train-parallel](https://cloud.githubusercontent.com/assets/2569565/10926311/ddceea6e-824a-11e5-96ad-1b64d1cc9ae4.png)
 
+That means for parallel processes there will be
+1. parallel setup and merge time overhead
+2. RAM or memory overhead
+
+If we choose another method we can see that we need an substantial amount of time to just setup the calculation, distribute all the data to the different CPUs or nodes and then after the calculation is finished everything needs to be combined and merged again. So below we can see that for the cubist method it took 91 seconds in sequential code (user time), but only 2 seconds (user time) in parallel mode. And when we observed the thread firing in real time we can see that the CPUs are indeed only active at 100% for **2 seconds**. This would be a superficial 45-fold speedup if no data preparation would be needed. 
+
+It becomes clear that parallel use is not sufficient for small 1-2 min examples, but once the code runs minutes, or hours or days (hopefully not) then parallelism is the only way out.
+
+```R
+library(doParallel); cl <- makeCluster(16); registerDoParallel(cl) 
+  require(caret); data(BloodBrain); 
+  fit1 <- train(bbbDescr, logBBB, "cubist"); 
+  fit1; fit1$times$everything
+stopCluster(cl); registerDoSEQ();
+
+# Cubist with one CPU [s]
+# user  system elapsed 
+# 91.20    0.04   91.27 
+
+# Cubist with 16 CPUs [s]
+# user  system elapsed 
+# 2.00    0.03   44.68 
+```
 
 ---
 
@@ -52,7 +75,8 @@ The advantage of parallel code is extreme, in many cases the scaling is linear, 
 
 * [R parallel] (https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
 * [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
-* 
+* [H2O] (http://h2o.ai/) - H2O.ai - Fast Scalable Machine Learning also exploits parallelism
+* [Formulize] (http://www.nutonian.com/) - nutonian Formulize uses parallel genetic algorithms and cloud computing
 
 **Source code**: 
 
