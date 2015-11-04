@@ -15,7 +15,7 @@ library(doParallel); cl <- makeCluster(4); registerDoParallel(cl)
   fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 stopCluster(cl); registerDoSEQ();
 ```
-In both cases we will get the same result if a seed was set. To explain the above example: **First** register parallel backend, **second** run the caret train function and **third** un-register the parallel backend. There is of course a certain [overhead] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Snippets) for setting-up parallel functions its usually a few seconds
+In both cases we will get the same result if a seed was set. To explain the above example: **First** register parallel backend, **second** run the caret train function and **third** un-register the parallel backend. There is of course a certain [overhead] (https://github.com/tobigithub/R-parallel/wiki/R-parallel-Snippets) for setting-up parallel functions its usually a few seconds.
 
 ```R
 >   fit1 <- train(bbbDescr, logBBB, "knn"); fit1
@@ -39,6 +39,8 @@ The final value used for the model was k = 9.
 ```
 
 Final words: Many of the older caret examples use doMC. That is quite frustrating for new beginners who have not worked with R under Windows, because doMC is not supported under WIN. Due to that it is better to use the library(doParallel) which is a new merger of doSNOW and doMC. Or one can also use the native parallel package which is a merger of snow and multicore.
+
+---
 
 ---
 
