@@ -3,6 +3,6 @@
 *  caret-ML [Setups] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Benchmarks] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Examples] (https://github.com/tobigithub/caret-machine-learning/wiki)
-*  caret-ML [Snippets] (https://github.com/tobigithub/caret-machine-learning/wiki)
+*  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
 *  caret-ML [Errors] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Links and blogs] (https://github.com/tobigithub/caret-machine-learning/wiki)
