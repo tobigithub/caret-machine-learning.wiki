@@ -41,6 +41,8 @@ The final value used for the model was k = 9.
 Final words: Many of the older caret examples use doMC. That is quite frustrating for new beginners who have not worked with R under Windows, because doMC is not supported under WIN. Due to that it is better to use the library(doParallel) which is a new merger of doSNOW and doMC. Or one can also use the native parallel package which is a merger of snow and multicore.
 
 ---
+The advantage of parallel code is extreme, in many cases the scaling is linear, so what takes one hour on a single CPU is finished in 2 minutes with a 32-CPU setup. Running parallel code requires lots of memory, some packages allocate up to 4 GByte per parallel client, hence 32 CPUs would require 4x32 = 128 GByte RAM. That is normal for a workstation, but maybe problematic for home computers.
+
 
 ---
 
@@ -48,6 +50,7 @@ Final words: Many of the older caret examples use doMC. That is quite frustratin
 
 * [R parallel] (https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
 * [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
+* 
 
 **Source code**: 
 
