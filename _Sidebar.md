@@ -1,6 +1,6 @@
 *  caret-ML [Home] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Overview] https://github.com/tobigithub/caret-machine-learning/wiki)
-*  caret-ML [Setups] (https://github.com/tobigithub/caret-machine-learning/wikitups)
+*  caret-ML [Setups] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Benchmarks] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Examples] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Snippets] (https://github.com/tobigithub/caret-machine-learning/wiki)
