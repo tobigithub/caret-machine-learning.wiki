@@ -101,10 +101,9 @@ registerDoSEQ()
 ````
 ---
 
-The use of multiple caret models is especially 
+The use of parallelism is especially important when using multiple caret models. Alltough we can execute those in classical loops we can also use lapply and sapply (vector and matrix operations) in R. The example code below applies the five models "qrf","xgbTree","rknn","knn","rf" and compares them in terms of regression goodness-of-fit R2 and RMSE errors. So we can quicly see the "rf" is not the best method to use, but xgbTree or eXtreme Gradient Boosting gives a better result for training. Of course we would need to validate the results with a split-set or holdout-set to come to a final conclusion.
 
 ```R
-
 require(caret); data(BloodBrain); m <- c("qrf","xgbTree","rknn","knn","rf");
 library(doParallel); cl <- makeCluster(8); registerDoParallel(cl)
   
@@ -114,7 +113,8 @@ library(doParallel); cl <- makeCluster(8); registerDoParallel(cl)
   seeds <- lapply(seeds, function(x) 1:20); 
   
   # train the 5 methods from vector(m)
-  t1 <- train(bbbDescr, logBBB, (x),trControl = trainControl(method = "cv",seeds=seeds))})
+  t1 <- train(bbbDescr, logBBB, (x),
+  	trControl = trainControl(method = "cv",seeds=seeds))})
   r2 <- lapply(1:length(t2), function(x) {
         cat(sprintf("%-10s",(m[x])));
         cat(t2[[x]]$results$Rsquared[which.min(t2[[x]]$results$RMSE)],"\t");
