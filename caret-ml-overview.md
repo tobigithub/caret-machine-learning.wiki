@@ -2,7 +2,8 @@ The R [**caret** package](https://github.com/topepo/caret) is a wrapper for almo
 
 ![caret-machine-learning-overview](https://cloud.githubusercontent.com/assets/2569565/10949964/64c8f31c-82ea-11e5-9c6c-1689fd9f19e6.PNG)
 
-
+Every week new ML methods are integrated, there is no discrimination, fast/slow, if there is a model it will eventually find its way into caret. Of course the user could also integrate own methods. The list below shown in the horrible GitHub MarkDown Table (words cut off, no sorting, big clumsy font) is from version 6.058 around 2015. We can of course also programmatically obtain the list which is discussed in the caret setup chapter.
+ 
 ---
 **Current models covered**
 
@@ -208,7 +209,13 @@ The R [**caret** package](https://github.com/topepo/caret) is a wrapper for almo
 | 198 | Tree Augmented Naive Bayes Classifier Structure Learner Wrapper           | tanSearch             | Classification |
 | 199 | Bagged CART                                                               | treebag               | Dual Use       |
 | 200 | Variational Bayesian Multinomial Probit Regression                        | vbmpRadial            | Classification |
-
+| 200 | Variational Bayesian Multinomial Probit Regression | vbmpRadial    | Classification | vbmp          | estimateTheta             |
+| 201 | Partial Least Squares                              | widekernelpls | Dual Use       | pls           | ncomp                     |
+| 202 | Wang and Mendel Fuzzy Rules                        | WM            | Regression     | frbs          | num.labels, type.mf       |
+| 203 | Weighted Subspace Random Forest                    | wsrf          | Classification | wsrf          | mtry                      |
+| 204 | eXtreme Gradient Boosting                          | xgbLinear     | Dual Use       | xgboost       | nrounds, lambda, alpha    |
+| 205 | eXtreme Gradient Boosting                          | xgbTree       | Dual Use       | xgboost, plyr | nrounds, max_depth, eta   |
+| 206 | Self-Organizing Maps                               | xyf           | Dual Use       | kohonen       | xdim, ydim, xweight, topo |
 ---
  
 
