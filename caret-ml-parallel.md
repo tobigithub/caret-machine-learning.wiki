@@ -7,7 +7,7 @@ require(caret); data(BloodBrain);
 fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 ```
 
-**Parallel code** register 4 cores (no worries if you only have 4) and train in parallel
+**Parallel code** register 4 cores (no worries if you only have 4) and train in parallel. Observe the first line which installs the parallel client and last line below which removes it. The code inside the parallel bracket stays the same as in the above sequential code example. No fiddling around. Very easy.
 ```R
 # train caret regression with 4 CPUs
 library(doParallel); cl <- makeCluster(4); registerDoParallel(cl) 
