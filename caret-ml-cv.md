@@ -4,7 +4,7 @@
 2. Test set (30% of data)
 3. Validation set (+30% of new data)
 
-Some people merge training an test set and just perform cross-validations on them and then use the validation set for "validation". Caret provides for different six different CV methods. 
+Some people merge training an test set and just perform cross-validations on them and then use the validation set for "validation". Caret provides for different six different CV methods. Explanations can be found [here](http://machinelearningmastery.com/how-to-estimate-model-accuracy-in-r-using-the-caret-package/).
 
 | Num | Name       | Speed   | Accuracy | Name                           |
 |-----|------------|---------|----------|--------------------------------|
@@ -13,7 +13,7 @@ Some people merge training an test set and just perform cross-validations on the
 | 3   | LOOCV      | slooow  | good     | leave-one-out cross-validation |
 | 4   | cv         | fast    | good     |                                |
 | 5   | repeatedcv | fast    | good     |                                |
-| 6   | boot       | fast    | ok       |                                |
+| 6   | boot       | fast    | ok       | bootstrap                      |
 | 7   | none       | fastest | no       | none                           |
 
 Speed, of course using no CV (method none) is the fastest, all others are good options and always should be enabled. be aware that depending on your settings method LOOCV maybe 40-fold slower than other methods. 
@@ -28,7 +28,7 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 
 # cross-validation example with method boot 
   require(caret); data(BloodBrain); set.seed(123);
-  tc <- trainControl(method="boot",number=3)
+  tc <- trainControl(method="boot")
   fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn");  fit1
 ```
 
