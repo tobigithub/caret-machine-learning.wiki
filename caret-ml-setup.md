@@ -11,12 +11,19 @@ Using the "simple caret installation" has two caveats, for example under WINDOWS
 
 **Comfort caret installation**
 ```R
-# installs most of the 340 caret dependencies + seven commonly used but not all of them
-mostCommon <- c("caret", "ggplot2", "data.table", "plyr", "knitr", "shiny", "xts", "lattice")
-install.packages(mostCommon, dependencies = c("Imports", "Depends", "Suggests"))
-require(caret); sessionInfo()
+# installs most of the 340 caret dependencies + caret book + seven commonly used but not all of them
+mostCommon <- c("caret", "AppliedPredictiveModeling", "ggplot2", "data.table", 
+                "plyr", "knitr", "shiny", "xts", "lattice")
+install.packages(mostCommon, dependencies = c("Imports", "Depends", "Suggests"))  
+require(caret); sessionInfo();
 ```
 
+Testing if caret works
+
+```R
+require(caret)
+sessionInfo()
+````
 
 
 ---
