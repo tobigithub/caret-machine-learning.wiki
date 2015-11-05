@@ -21,7 +21,8 @@ mostP <- c("caret", "AppliedPredictiveModeling", "ggplot2",
 install.packages(mostP, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 ```
-The comfort mode installs the libraries from the caret book and the seven most commonly libraries. 
+The comfort mode installs the libraries from the caret book and the seven most commonly libraries. It is for those who just want to run a few rf and knn models but are not seriously interested in trying all 200 methods, ensembles, bags and 
+
 ---
 
 **deLuxe caret installation**
@@ -92,6 +93,7 @@ require(caret)
 **Source code**: 
 
 * [caret-setup-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup)
+* [caret updates] (https://github.com/topepo/caret/blob/master/release_process/update_pkgs.R)
 * [miniCRAN] (https://github.com/RevolutionAnalytics/miniCRAN)
 
 ----
