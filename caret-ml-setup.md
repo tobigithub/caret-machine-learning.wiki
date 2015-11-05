@@ -21,6 +21,7 @@ mostP <- c("caret", "AppliedPredictiveModeling", "ggplot2",
 install.packages(mostP, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 ```
+The comfort mode installs the libraries from the caret book and the seven most commonly libraries. 
 ---
 
 **deLuxe caret installation**
@@ -42,7 +43,16 @@ require(caret); sessionInfo();
 cLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
 install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests"))
 
+# now load caret packages from BioConductor
+# this is a static solution (not good) check with below URL for more info
+# https://github.com/topepo/caret/blob/master/release_process/update_pkgs.R
+source("https://bioconductor.org/biocLite.R")
+biocLite()
+biocLite(c("arm", "gpls", "logicFS", "vbmp"))
 ```
+The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 400 packages installed 
+
+---
 
 **Testing if caret works**
 
