@@ -1,15 +1,21 @@
 The installation of caret seems quite simple. However you will notice that installing the most common packages and over 200 dependencies will take a while. For installing just a randomForest with caret or knn that seems fine, lazy loading will usually load them. However when code is hosted on other repositories such as BioConductor, R-Forge etc and requires code compilations and additional dependecies such as python and JAVA a full caret installation can become quite a hazzle.  
 
 
-Simple caret installation
+**Simple caret installation**
 
 ```R
 # caret simple installation with most methods attached
 install.packages("caret", dependencies = c("Imports", "Depends", "Suggests"))
 ```
-Using the "simple caret installation" has two caveats, for example under WINDOWS when using the Microsoft CRAN mirror from [REVO](http://cran.revolutionanalytics.com/) the caret version is usually behind the official CRAN mirror. Although the simplified version will install over 330 packages not all true dependencies will be covered. Many additional packages will ask at run-time to be loaded and then the user has to enter 0 or 1. This can become quite annoying during long runs of all 200 packages or after package updates.
+Using the "simple caret installation" has two caveats, for example under WINDOWS when using the Microsoft CRAN mirror from [REVO](http://cran.revolutionanalytics.com/) the caret version is usually behind the official CRAN mirror. Although the simplified version will install over 330 packages not all true dependencies will be covered. Many additional 200 packages such a Boruta will ask at run-time to be loaded and then the user has to enter 0 or 1. This can become quite annoying during long runs of all 200 methods or after package updates.
 
+**Comfort caret installation**
+```R
+# installs most of the 340 caret dependencies + seven commonly used but not all of them
+mostCommon <- c("caret", "ggplot2", "data.table", "plyr", "knitr", "shiny", "xts", "lattice")
+install.packages(mostCommon, dependencies = c("Imports", "Depends", "Suggests"))          
 
+### END
 ---
 
 
