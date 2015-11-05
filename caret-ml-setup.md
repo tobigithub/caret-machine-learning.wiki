@@ -23,6 +23,27 @@ require(caret); sessionInfo();
 ```
 ---
 
+**deLuxe caret installation**
+```R
+# deLuxe setup of caret package with allmost all required caret libraries 
+# https://github.com/tobigithub/caret-machine-learning
+# Tobias Kind (2015)
+ 
+# installs most of the 340 caret dependencies + seven commonly used but not all of them
+mCom <- c("caret", "AppliedPredictiveModeling", "ggplot2", 
+                "data.table", "plyr", "knitr", "shiny", "xts", "lattice")
+install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))          
+
+# then load caret and check which additional libraries 
+# covering over 200 models need to be installed
+require(caret); sessionInfo();
+
+# use carey getModelInfo() and modelLookup() to obtain all related libraries
+caretLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
+install.packages(caretLibs, dependencies = c("Imports", "Depends", "Suggests")) 
+
+```
+
 **Testing if caret works**
 
 ```R
