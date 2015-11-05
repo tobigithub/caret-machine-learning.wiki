@@ -52,14 +52,14 @@ source("https://bioconductor.org/biocLite.R")
 biocLite()
 biocLite(c("arm", "gpls", "logicFS", "vbmp"))
 ```
-The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 400 packages installed 
+The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 400 packages installed, however in good old R manner, things can break at any time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break the package loading. During install certain packages maybe overwritten or can not be overwritten so that additional errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
 
 ---
 
 **Testing if caret works**
 
 ```R
-require(caret)
+library(caret)
 sessionInfo()
 
 data(BloodBrain); set.seed(123)
