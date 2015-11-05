@@ -25,6 +25,7 @@ The comfort mode installs the libraries from the caret book and the seven most c
 ---
 
 **deLuxe caret installation**
+
 ```R
 # deLuxe setup of caret package with allmost all required caret libraries 
 # https://github.com/tobigithub/caret-machine-learning
