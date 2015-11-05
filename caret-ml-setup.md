@@ -9,6 +9,8 @@ install.packages("caret", dependencies = c("Imports", "Depends", "Suggests"))
 ```
 Using the "simple caret installation" has two caveats, for example under WINDOWS when using the Microsoft CRAN mirror from [REVO](http://cran.revolutionanalytics.com/) the caret version is usually behind the official CRAN mirror. Although the simplified version will install over 330 packages not all true dependencies will be covered. Many additional 200 packages such a Boruta will ask at run-time to be loaded and then the user has to enter 0 or 1. This can become quite annoying during long runs of all 200 methods or after package updates.
 
+---
+
 **Comfort caret installation**
 ```R
 # installs most of the 340 caret dependencies and
@@ -18,6 +20,7 @@ mostP <- c("caret", "AppliedPredictiveModeling", "ggplot2",
 install.packages(mostP, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 ```
+---
 
 **Testing if caret works**
 
@@ -33,6 +36,7 @@ fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 # 134 predictors
 # and more
 ````
+---
 
 **caret use after installation**
 Please observe that the libraries are only installed once. There is no need to install the 400 dependent libraries again and again. If caret is used it will be called with: 
