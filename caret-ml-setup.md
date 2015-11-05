@@ -32,26 +32,26 @@ The comfort mode installs the libraries from the caret book and the seven most c
 # deLuxe setup of caret package with allmost all 765 required caret libraries 
 # https://github.com/tobigithub/caret-machine-learning
 # Tobias Kind (2015)
+
+# 1) load caret packages from BioConductor, answer 'n' for updates
+source("http://bioconductor.org/biocLite.R")
+biocLite()
+biocLite(c("arm", "gpls", "logicFS", "vbmp"))
  
-# installs most of the 340 caret dependencies + seven commonly used ones
+# 2) installs most of the 340 caret dependencies + seven commonly used ones
 mCom <- c("caret", "AppliedPredictiveModeling", "ggplot2", 
                 "data.table", "plyr", "knitr", "shiny", "xts", "lattice")
 install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))     
 
-# then load caret and check which additional libraries 
+# 3) load caret and check which additional libraries 
 # covering over 200 models need to be installed
 require(caret); sessionInfo();
 
-# use carey getModelInfo() to obtain all related libraries
+# use caret getModelInfo() to obtain all related libraries
 cLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
+detach("package:caret", unload=TRUE)
 install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests"))
 
-# now load caret packages from BioConductor
-# this is a static solution (not good) check with below URL for more info
-# https://github.com/topepo/caret/blob/master/release_process/update_pkgs.R
-source("https://bioconductor.org/biocLite.R")
-biocLite()
-biocLite(c("arm", "gpls", "logicFS", "vbmp"))
 ```
 The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break the package loading. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
 
