@@ -19,7 +19,7 @@ Some people merge training an test set and just perform cross-validations on the
 Speed, of course using no CV (method none) is the fastest, all others are good options and always should be enabled. be aware that depending on your settings method LOOCV maybe 40-fold slower than other methods. 
 
 ----
-**Examples of all cross-validation methods**
+**Simple example caret cross-validation methods**
 
 ```R
 # Single example, no cross-validation
@@ -30,7 +30,13 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
   require(caret); data(BloodBrain); set.seed(123);
   tc <- trainControl(method="boot")
   fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn");  fit1
+```
+---
 
+**All six CV-methods in caret**
+Now it maybe interesting to see which CV method performs best or to use benchmarks. One can do that sequentially one-by-one which is easier to understand or in a loop which is more human readable. In R we can also use lapply which returns a list or sapply which returns a matrix. Because the results are rather complicated I prefer loops or sequential code.
+
+```R
 # All available six cross-validation methods applied  
   require(caret); data(BloodBrain); 
   cvMethods <- c("boot632","LGOCV","LOOCV","cv","repeatedcv", "boot" );
@@ -38,10 +44,18 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
                     fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn") }); all 
   all[4, ]
 
+# All caret cross-validation methods applied using lapply (list result) 
+  require(caret); data(BloodBrain); 
+  cvMethods <- c("boot632","LGOCV","LOOCV","cv","repeatedcv", "boot");
+  all <- lapply(cvMethods ,function(x) {set.seed(123); print(x); tc <- trainControl(method=(x))
+                    fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn") })  
+  all
 ```
 The latest lapply and sapply method examples gives us a nice view of the different cross-validations at once. So we can see which method performs best, extract the times for performing CVs and do more. Of course such complicated matrices are hard to handle, because they are multi-dimensional. Here assigning single model names and looping trough them may be easier.
 
 ````
+# output from knn with methods "boot632","LGOCV","LOOCV","cv","repeatedcv", "boot" 
+
 $boot632
   k      RMSE  Rsquared     RMSESD RsquaredSD RMSEApparent RsquaredApparent
 1 5 0.6261169 0.3796949 0.06194791 0.08109902    0.5118315        0.5759892
