@@ -1,4 +1,4 @@
-Cross-validations (CV) are a possible cure for overfitting. [Overfitting](https://www.google.com/search?q=overfitting) refers to the concept that the model is well built using the test-set, however when an unknown external validation set is applied the model completely fails. The best way to avoid overfitting is always to perform a three-way split 
+**Cross-validations (CV)** are a possible cure for overfitting. [Overfitting](https://www.google.com/search?q=overfitting) refers to the concept that the model is well built using the test-set, however when an unknown external validation set is applied the model completely fails. The best way to avoid overfitting is always to perform a three-way split 
 
 1. Training set (70% of data)
 2. Test set (30% of data)
