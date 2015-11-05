@@ -1,4 +1,5 @@
-The installation of caret seems quite simple. However you will notice that installing the most common packages and over 200 dependencies will take a while. For installing just a randomForest with caret or knn that seems fine, lazy loading will usually load them. However when code is hosted on other repositories such as BioConductor, R-Forge etc and requires code compilations and additional dependencies such as python and JAVA a full caret installation can become quite a hazzle. For beginner mode just use the simple installer with the R one liner. For experts use the [**deLuxe caret installer**](http://raw.githubusercontent.com/tobigithub/caret-machine-learning/master/caret-setup/caret-setup-deLuxe.R), based on popular demand, which will install almost all 400 libraries that are required by caret. 
+The installation of caret seems quite simple. However you will notice that installing the most common packages and over 200 dependencies will take a while. For installing just a randomForest with caret or knn that seems fine, lazy loading will usually load them. However when code is hosted on other repositories such as BioConductor, R-Forge etc and requires code compilations and additional dependencies such as python and JAVA a full caret installation can become quite a hazzle. 
+For beginner mode just use the simple installer with the R one liner. Machine learning experts use the [**deLuxe caret installer**](http://raw.githubusercontent.com/tobigithub/caret-machine-learning/master/caret-setup/caret-setup-deLuxe.R), based on popular demand, which will install almost all 765 libraries that are required by caret. 
 
 ---
 
@@ -28,7 +29,7 @@ The comfort mode installs the libraries from the caret book and the seven most c
 **deLuxe caret installation**
 
 ```R
-# deLuxe setup of caret package with allmost all required caret libraries 
+# deLuxe setup of caret package with allmost all 765 required caret libraries 
 # https://github.com/tobigithub/caret-machine-learning
 # Tobias Kind (2015)
  
