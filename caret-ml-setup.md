@@ -32,15 +32,15 @@ require(caret); sessionInfo();
 # installs most of the 340 caret dependencies + seven commonly used ones
 mCom <- c("caret", "AppliedPredictiveModeling", "ggplot2", 
                 "data.table", "plyr", "knitr", "shiny", "xts", "lattice")
-install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))          
+install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))     
 
 # then load caret and check which additional libraries 
 # covering over 200 models need to be installed
 require(caret); sessionInfo();
 
-# use carey getModelInfo() and modelLookup() to obtain all related libraries
+# use carey getModelInfo() to obtain all related libraries
 cLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
-install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests")) 
+install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests"))
 
 ```
 
