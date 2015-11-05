@@ -21,7 +21,7 @@ Using the "simple caret installation" has two caveats, for example under WINDOWS
 
 **Source code**: 
 
-* [caret-parallel-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup)
+* [caret-setup-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup)
 * [miniCRAN] (https://github.com/RevolutionAnalytics/miniCRAN)
 
 ----
