@@ -45,15 +45,14 @@ install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))
 
 # 3) load caret and check which additional libraries 
 # covering over 200 models need to be installed
-require(caret); sessionInfo();
-
 # use caret getModelInfo() to obtain all related libraries
+require(caret); sessionInfo();
 cLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
 detach("package:caret", unload=TRUE)
 install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests"))
-
+### END
 ```
-The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break the package loading. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
+The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any given time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break when loading a package. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
 
 ---
 
