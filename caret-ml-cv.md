@@ -21,6 +21,17 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 ----
 **Examples of all cross-validation methods**
 
+```R
+# Single example, no cross-validation
+  require(caret); data(BloodBrain); set.seed(123);
+  fit1 <- train(bbbDescr, logBBB, "knn"); fit1
+
+# cross-validation example with method boot 
+  require(caret); data(BloodBrain); set.seed(123);
+  tc <- trainControl(method="boot",number=3)
+  fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn");  fit1
+```
+
 ----
 **Links**
 
