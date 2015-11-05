@@ -26,6 +26,6 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 
 * [Overfitting examples](https://www.quora.com/What-is-an-intuitive-explanation-of-overfitting) - some discussions about overfitting 
 
-* [caret CV examples](http://machinelearningmastery.com/how-to-estimate-model-accuracy-in-r-using-the-caret-package/) - simple useful examples to perform caret CVs
+* [caret CV examples](http://machinelearningmastery.com/how-to-estimate-model-accuracy-in-r-using-the-caret-package/) - simple useful examples to perform caret CVs, each method is explained
 
 * [04_Over_Fitting.R](https://github.com/cran/AppliedPredictiveModeling/blob/master/inst/chapters/04_Over_Fitting.R) - chapter 4 from the caret book, beware example is rather large
