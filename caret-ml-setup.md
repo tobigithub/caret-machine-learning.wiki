@@ -39,8 +39,8 @@ install.packages(mCom, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 
 # use carey getModelInfo() and modelLookup() to obtain all related libraries
-caretLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
-install.packages(caretLibs, dependencies = c("Imports", "Depends", "Suggests")) 
+cLibs <- unique(unlist(lapply(getModelInfo(), function(x) x$library)))
+install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests")) 
 
 ```
 
