@@ -22,7 +22,7 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 **Examples of all cross-validation methods**
 
 ----
-Links
+**Links**
 
 * [Overfitting examples](https://www.quora.com/What-is-an-intuitive-explanation-of-overfitting) - some discussions about overfitting 
 
