@@ -52,7 +52,7 @@ detach("package:caret", unload=TRUE)
 install.packages(cLibs, dependencies = c("Imports", "Depends", "Suggests"))
 
 # 4) load packages from R-Forge
-install.packages(c("CHAID","rPython"), repos="http://R-Forge.R-project.org")
+install.packages(c("CHAID"), repos="http://R-Forge.R-project.org")
 
 # 5) Restart R, clean-up mess, and say 'y' when asked
 # All packages that are not in CRAN such as SDDA need to be installed by hand
