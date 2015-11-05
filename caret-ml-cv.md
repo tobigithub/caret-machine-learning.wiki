@@ -19,6 +19,9 @@ Some people merge training an test set and just perform cross-validations on the
 Speed, of course using no CV (method none) is the fastest, all others are good options and always should be enabled. be aware that depending on your settings method LOOCV maybe 40-fold slower than other methods. 
 
 ----
+**Examples of all cross-validation methods**
+
+----
 Links
 
 * [Overfitting examples](https://www.quora.com/What-is-an-intuitive-explanation-of-overfitting) - some discussions about overfitting 
