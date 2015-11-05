@@ -58,7 +58,7 @@ install.packages(c("CHAID","rPython"), repos="http://R-Forge.R-project.org")
 # All packages that are not in CRAN such as SDDA need to be installed by hand
 source("http://bioconductor.org/biocLite.R")
 biocLite()
-biocLite(c("gpls", "logicFS", "rPython", "SDDA", "vbmp"))
+biocLite(c("gpls", "logicFS", "vbmp"))
 ### END
 ```
 The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any given time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break when loading a package. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
