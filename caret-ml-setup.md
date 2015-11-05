@@ -19,13 +19,27 @@ install.packages(mostP, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 ```
 
-Testing if caret works
+**Testing if caret works**
 
 ```R
 require(caret)
 sessionInfo()
+
+data(BloodBrain); set.seed(123)
+fit1 <- train(bbbDescr, logBBB, "knn"); fit1
+
+# k-Nearest Neighbors 
+# 208 samples
+# 134 predictors
+# and more
 ````
 
+Please observe that the libraries are only installed once. There is no need to install the 400 dependent libraries again and again. If caret is used it will be called with: 
+```R
+library(caret)
+#or
+require(caret)
+````
 
 ---
 
