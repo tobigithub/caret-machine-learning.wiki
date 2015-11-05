@@ -34,6 +34,7 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 ---
 
 **All six CV-methods in caret**
+
 Now it maybe interesting to see which CV method performs best or to use benchmarks. One can do that sequentially one-by-one which is easier to understand or in a loop which is more human readable. In R we can also use lapply which returns a list or sapply which returns a matrix. Because the results are rather complicated I prefer loops or sequential code.
 
 ```R
@@ -54,7 +55,8 @@ Now it maybe interesting to see which CV method performs best or to use benchmar
 The latest lapply and sapply method examples gives us a nice view of the different cross-validations at once. So we can see which method performs best, extract the times for performing CVs and do more. Of course such complicated matrices are hard to handle, because they are multi-dimensional. Here assigning single model names and looping trough them may be easier.
 
 ````
-# output from knn with methods "boot632","LGOCV","LOOCV","cv","repeatedcv", "boot" 
+# output from knn with methods 
+# "boot632","LGOCV","LOOCV","cv","repeatedcv", "boot" 
 
 $boot632
   k      RMSE  Rsquared     RMSESD RsquaredSD RMSEApparent RsquaredApparent
@@ -111,3 +113,6 @@ none
 * [caret CV examples](http://machinelearningmastery.com/how-to-estimate-model-accuracy-in-r-using-the-caret-package/) - simple useful examples to perform caret CVs, each method is explained
 
 * [04_Over_Fitting.R](https://github.com/cran/AppliedPredictiveModeling/blob/master/inst/chapters/04_Over_Fitting.R) - chapter 4 from the caret book, beware example is rather large
+
+**Source code**
+* [caret-cv-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-cv) - examples from the page above
