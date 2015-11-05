@@ -1,5 +1,5 @@
 The installation of caret seems quite simple. However you will notice that installing the most common packages and over 200 dependencies will take a while. For installing just a randomForest with caret or knn that seems fine, lazy loading will usually load them. However when code is hosted on other repositories such as BioConductor, R-Forge etc and requires code compilations and additional dependencies such as python and JAVA a full caret installation can become quite a hazzle. 
-For beginner mode just use the simple installer with the R one liner. Machine learning experts use the [**deLuxe caret installer**](http://raw.githubusercontent.com/tobigithub/caret-machine-learning/master/caret-setup/caret-setup-deLuxe.R), based on popular demand, which will install almost all 765 libraries that are required by caret. 
+For beginner mode just use the simple installer with the R one liner. Machine learning experts use the [**deLuxe caret installer**](http://raw.githubusercontent.com/tobigithub/caret-machine-learning/master/caret-setup/caret-setup-deLuxe.R), based on popular demand, which will install almost all **765 libraries** that are required by caret. 
 
 ---
 
@@ -53,7 +53,7 @@ source("https://bioconductor.org/biocLite.R")
 biocLite()
 biocLite(c("arm", "gpls", "logicFS", "vbmp"))
 ```
-The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 400 packages installed, however in good old R manner, things can break at any time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break the package loading. During install certain packages maybe overwritten or can not be overwritten so that additional errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
+The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break the package loading. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
 
 ---
 
