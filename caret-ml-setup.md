@@ -34,6 +34,7 @@ fit1 <- train(bbbDescr, logBBB, "knn"); fit1
 # and more
 ````
 
+**caret use after installation**
 Please observe that the libraries are only installed once. There is no need to install the 400 dependent libraries again and again. If caret is used it will be called with: 
 ```R
 library(caret)
