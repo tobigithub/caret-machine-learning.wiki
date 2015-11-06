@@ -55,25 +55,20 @@ Now it maybe interesting to see which CV method performs best or to use benchmar
 The latest lapply and sapply method examples gives us a nice view of the different cross-validations at once. So we can see which method performs best, extract the times for performing CVs and do more. Of course such complicated matrices are hard to handle, because they are multi-dimensional. Here assigning single model names and looping trough them may be easier.
 
 ````
- # extract the used cvMethods (redundant because already incvMethods) 
+require(caret); data(BloodBrain); 
+cvMethods <- c("boot632","LGOCV","LOOCV","cv","repeatedcv", "boot");
+all <- lapply(cvMethods ,function(x) {set.seed(123); print(x); tc <- trainControl(method=(x))
+             fit1 <- train(bbbDescr, logBBB, trControl=tc, method="knn") }); all;
+  
+  # extract the used cvMethods (redundant because already incvMethods) 
   myNames <- lapply(1:6, function(x) all[[x]]$control$method)
   # save results
   results <- sapply(all,getTrainPerf)
   # change column Names to cv methods
-   colnames(results) <- myNames; 
+  colnames(results) <- myNames; 
   # get the results
   results
- 
-#               boot632   LGOCV     LOOCV     cv        repeatedcv boot     
-# TrainRMSE     0.619778  0.6275048 0.6309407 0.6192086 0.6192086  0.66943  
-# TrainRsquared 0.4009745 0.3554037 0.3429081 0.3831812 0.3831812  0.3140373
-# method        "knn"     "knn"     "knn"     "knn"     "knn"      "knn"    
-# "none" can not be included in lapply/sapply
-none
-  k  RMSE       Rsquared   RMSE SD     Rsquared SD
-  5  0.7080781  0.2617369  0.06097704  0.07784421 
-  7  0.6934844  0.2785458  0.06193955  0.08353033 
-  9  0.6819015  0.2956399  0.05684083  0.07999218 
+
 
 
 ````
