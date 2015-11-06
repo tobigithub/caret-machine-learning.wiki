@@ -10,7 +10,7 @@
 
 **Blogs and Links**
 
-* [TEXT] (https://) - An text  
+* [ML Mastery] (http://machinelearningmastery.com/start-here/) - An very informative ML blog covering useful examples including caret, WEKA, Azure and others  
 
 * [TEXT] (https://) - An text  
 
