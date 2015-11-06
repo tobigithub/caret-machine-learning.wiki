@@ -54,7 +54,8 @@ Now it maybe interesting to see which CV method performs best or to use benchmar
 ```
 The latest lapply and sapply method examples gives us a nice view of the different cross-validations at once. So we can see which method performs best, extract the times for performing CVs and do more. Of course such complicated matrices are hard to handle, because they are multi-dimensional. Here assigning single model names and looping trough them may be easier.
 
-````
+````R
+# Print all caret cv methods for a given dataset and method
 require(caret); data(BloodBrain); 
 cvMethods <- c("boot632","LGOCV","LOOCV","cv","repeatedcv", "boot");
 all <- lapply(cvMethods ,function(x) {set.seed(123); print(x); tc <- trainControl(method=(x))
@@ -69,9 +70,13 @@ all <- lapply(cvMethods ,function(x) {set.seed(123); print(x); tc <- trainContro
   # get the results
   results
 
-
+#               boot632   LGOCV     LOOCV     cv        repeatedcv boot     
+# TrainRMSE     0.619778  0.6275048 0.6309407 0.6192086 0.6192086  0.66943  
+# TrainRsquared 0.4009745 0.3554037 0.3429081 0.3831812 0.3831812  0.3140373
+# method        "knn"     "knn"     "knn"     "knn"     "knn"      "knn"    
 
 ````
+So here we have it essentially a way to output all CV methods in a few lines of code, of course it could be condensed more, but it will come quite handy for all kinds of modifications, including the correct data-splitting method and resampling and validation performance.
 
 
 ----
