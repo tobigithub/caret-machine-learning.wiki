@@ -139,6 +139,7 @@ stopCluster(cl); registerDoSEQ();
 * [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
 * [H2O] (http://h2o.ai/) - H2O.ai - Fast Scalable Machine Learning also exploits parallelism
 * [Formulize] (http://www.nutonian.com/) - nutonian Formulize uses parallel genetic algorithms and cloud computing
+* [cubist examples] (http://www.r-bloggers.com/ensemble-learning-with-cubist-model/) - parallel ensemble
 * [Workstations] (http://www.thinkmate.com/systems/workstations/hpx) - Workstations for machine learning
 
 **Source code**: 
