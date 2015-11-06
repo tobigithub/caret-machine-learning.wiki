@@ -55,45 +55,19 @@ Now it maybe interesting to see which CV method performs best or to use benchmar
 The latest lapply and sapply method examples gives us a nice view of the different cross-validations at once. So we can see which method performs best, extract the times for performing CVs and do more. Of course such complicated matrices are hard to handle, because they are multi-dimensional. Here assigning single model names and looping trough them may be easier.
 
 ````
-# output from knn with methods 
-# "boot632","LGOCV","LOOCV","cv","repeatedcv", "boot" 
-
-$boot632
-  k      RMSE  Rsquared     RMSESD RsquaredSD RMSEApparent RsquaredApparent
-1 5 0.6261169 0.3796949 0.06194791 0.08109902    0.5118315        0.5759892
-2 7 0.6309545 0.3604967 0.05501889 0.07513075    0.5501905        0.5045239
-3 9 0.6274618 0.3647268 0.05570068 0.07982014    0.5553246        0.5003046
-
-$LGOCV
-  k      RMSE  Rsquared     RMSESD RsquaredSD
-1 5 0.6440043 0.3477878 0.07479655  0.1167694
-2 7 0.6316786 0.3646151 0.07119781  0.1048287
-3 9 0.6429556 0.3439556 0.07475093  0.1084229
-
-$LOOCV
-  k      RMSE  Rsquared
-1 5 0.6534103 0.3046407
-2 7 0.6309407 0.3429081
-3 9 0.6312686 0.3407912
-
-$cv
-  k      RMSE  Rsquared     RMSESD RsquaredSD
-1 5 0.6263561 0.3639018 0.10689774  0.1614091
-2 7 0.6190778 0.3715400 0.09313535  0.1771161
-3 9 0.6185242 0.3736528 0.10212162  0.1816342
-
-$repeatedcv
-  k      RMSE  Rsquared     RMSESD RsquaredSD
-1 5 0.6263561 0.3639018 0.10689774  0.1614091
-2 7 0.6190778 0.3715400 0.09313535  0.1771161
-3 9 0.6185242 0.3736528 0.10212162  0.1816342
-
-$boot
-  k      RMSE  Rsquared     RMSESD RsquaredSD
-1 5 0.6926284 0.2654562 0.06194791 0.08109902
-2 7 0.6779573 0.2766762 0.05501889 0.07513075
-3 9 0.6694440 0.2858237 0.05570068 0.07982014
-
+ # extract the used cvMethods (redundant because already incvMethods) 
+  myNames <- lapply(1:6, function(x) all[[x]]$control$method)
+  # save results
+  results <- sapply(all,getTrainPerf)
+  # change column Names to cv methods
+   colnames(results) <- myNames; 
+  # get the results
+  results
+ 
+#               boot632   LGOCV     LOOCV     cv        repeatedcv boot     
+# TrainRMSE     0.619778  0.6275048 0.6309407 0.6192086 0.6192086  0.66943  
+# TrainRsquared 0.4009745 0.3554037 0.3429081 0.3831812 0.3831812  0.3140373
+# method        "knn"     "knn"     "knn"     "knn"     "knn"      "knn"    
 # "none" can not be included in lapply/sapply
 none
   k  RMSE       Rsquared   RMSE SD     Rsquared SD
