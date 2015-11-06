@@ -88,7 +88,7 @@ So here we have it essentially a way to output all CV methods in a few lines of 
 
 * [04_Over_Fitting.R](https://github.com/cran/AppliedPredictiveModeling/blob/master/inst/chapters/04_Over_Fitting.R) - chapter 4 from the caret book, beware example is rather large
 
-* [lapply, sapply](http://www.ats.ucla.edu/stat/r/library/advanced_function_r.htm) - its a loooop! Well in C/C++ explanations of apply, lapply, sapply, mapply, tapply and so on.
+* [lapply, sapply](http://www.ats.ucla.edu/stat/r/library/advanced_function_r.htm) - its a loooop (in C/C++). Explanations of apply, lapply, sapply, mapply, tapply and so on.
 
 **Source code**
 * [caret-cv-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-cv) - examples from the page above
