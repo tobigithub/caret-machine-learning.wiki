@@ -2,7 +2,7 @@
 
 * **[]()** - TEXT
 
-* **[]()** - TEXT
+* **[Practical Data Science with R ](https://www.manning.com/books/practical-data-science-with-r)** - By Nina Zumel and John Mount
 
 * **[]()** - TEXT
  
@@ -14,7 +14,7 @@
 
 * [TEXT] (https://) - An text  
 
-* [TEXT] (https://) - An text  
+ 
 
 * [TEXT] (https://) - An text  
 
@@ -29,6 +29,8 @@
 **Code and examples**
 
 * [TEXT] (https://) - An text  
+
+* [WinVector Book] (https://github.com/WinVector/zmPDSwR/tree/master/CodeExamples) - Code for the book Practical Data Science with R 
 
 * [TEXT] (https://) - An text  
 
