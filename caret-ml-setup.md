@@ -94,7 +94,7 @@ require(caret)
 
 **How to get all caret models for regression?**
 
-This is a simple one liner, the advantage of using modelLookup()$forReg is that all the new models are added. The disadvantage of course is that there is no information about speed, imminent and existing errors and memory requirements. So just passing modNames to an lapply/caret::train function will probably break or never finish due to multiple errors. Here the distinguised ML user has to do some due diligence and prepare and select the best models.
+This is a simple one liner, the advantage of using modelLookup()$forReg is that whenever caret is updated all the new models are added automatically. The disadvantage of course is that there is no information about speed, imminent and existing errors and memory requirements. So just passing modNames to an lapply/caret::train function will probably break or never finish due to multiple errors. Here the distinguised ML user has to do some due diligence and prepare and select the best models.
 ```R
 require(caret)
 modNames <- unique(modelLookup()[modelLookup()$forReg,c(1)])
