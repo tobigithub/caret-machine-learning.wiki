@@ -5,5 +5,4 @@
 *  caret-ML [Examples] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Cross-validations] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-cv)
 *  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
-*  caret-ML [Errors] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Links and blogs] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-links)
