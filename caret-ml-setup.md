@@ -90,6 +90,13 @@ library(caret)
 require(caret)
 ````
 
+**How to get all caret models for regression?**
+This is a simple one liner, the advantage of using modelLookup()$forReg is that all the new models are added. 
+```R
+require(caret)
+modNames <- unique(modelLookup()[modelLookup()$forReg,c(1)])
+modNames
+```
 ---
 
 
