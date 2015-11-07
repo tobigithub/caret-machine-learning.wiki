@@ -1,0 +1,1 @@
+The caret package [pre-processing methods](http://topepo.github.io/caret/preprocess.html) are included for variable cleaning, handling of missing values zero value imputations or exclusion of zero variance variables. 
