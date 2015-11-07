@@ -93,6 +93,7 @@ require(caret)
 ---
 
 **How to get all caret models for regression?**
+
 This is a simple one liner, the advantage of using modelLookup()$forReg is that all the new models are added. The disadvantage of course is that there is no information about speed, imminent and existing errors and memory requirements. So just passing modNames to an lapply/caret::train function will probably break or never finish due to multiple errors. Here the distinguised ML user has to do some due diligence and prepare and select the best models.
 ```R
 require(caret)
@@ -126,6 +127,44 @@ c("ANFIS", "avNNet", "bag", "bagEarth", "bagEarthGCV", "bartMachine",
 
 ---
 
+**How to get all caret models for classification?**
+Same simple one liner, however there are models for binary and multi-class classifications, so here one more step of fine-tuning needs to be done.
+
+```R
+require(caret)
+modNames <- unique(modelLookup()[modelLookup()$forClass,c(1)])
+length(modNames); modNames;
+```
+We can also observe that many models have dual use they cover regression and classification. Again models need to be benchmarked for speed, memory, accuracy, specificity and other performance metrics.
+
+```R
+c("ada", "AdaBag", "AdaBoost.M1", "amdai", "avNNet", "awnb", 
+"awtan", "bag", "bagEarth", "bagEarthGCV", "bagFDA", "bagFDAGCV", 
+"bartMachine", "bayesglm", "bdk", "binda", "blackboost", "Boruta", 
+"BstLm", "bstSm", "bstTree", "C5.0", "C5.0Cost", "C5.0Rules", 
+"C5.0Tree", "cforest", "chaid", "CSimca", "ctree", "ctree2", 
+"dnn", "dwdLinear", "dwdPoly", "dwdRadial", "earth", "elm", "evtree", 
+"extraTrees", "fda", "FH.GBML", "FRBCS.CHI", "FRBCS.W", "gam", 
+"gamboost", "gamLoess", "gamSpline", "gaussprLinear", "gaussprPoly", 
+"gaussprRadial", "gbm", "gcvEarth", "GFS.GCCL", "glm", "glmboost", 
+"glmnet", "glmStepAIC", "gpls", "hda", "hdda", "J48", "JRip", 
+"kernelpls", "kknn", "knn", "lda", "lda2", "Linda", "LMT", "loclda", 
+"logicBag", "LogitBoost", "logreg", "lssvmLinear", "lssvmPoly", 
+"lssvmRadial", "lvq", "mda", "Mlda", "mlp", "mlpWeightDecay", 
+"multinom", "nb", "nbDiscrete", "nbSearch", "nnet", "nodeHarvest", 
+"oblique.tree", "OneR", "ORFlog", "ORFpls", "ORFridge", "ORFsvm", 
+"ownn", "pam", "parRF", "PART", "partDSA", "pcaNNet", "pda", 
+"pda2", "PenalizedLDA", "plr", "pls", "plsRglm", "polr", "protoclass", 
+"qda", "QdaCov", "ranger", "rbf", "rbfDDA", "rda", "rf", "rFerns", 
+"RFlda", "rfRules", "rknn", "rknnBel", "rmda", "rocc", "rotationForest", 
+"rotationForestCp", "rpart", "rpart2", "rpartCost", "RRF", "RRFglobal", 
+"rrlda", "RSimca", "sda", "sddaLDA", "sddaQDA", "sdwd", "simpls", 
+"SLAVE", "slda", "smda", "snn", "sparseLDA", "spls", "stepLDA", 
+"stepQDA", "svmBoundrangeString", "svmExpoString", "svmLinear", 
+"svmLinear2", "svmPoly", "svmRadial", "svmRadialCost", "svmRadialWeights", 
+"svmSpectrumString", "tan", "tanSearch", "treebag", "vbmpRadial", 
+"widekernelpls", "wsrf", "xgbLinear", "xgbTree", "xyf")
+````
 
 **Additional material**: 
 
