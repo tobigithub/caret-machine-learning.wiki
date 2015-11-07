@@ -90,13 +90,40 @@ library(caret)
 require(caret)
 ````
 
+---
+
 **How to get all caret models for regression?**
-This is a simple one liner, the advantage of using modelLookup()$forReg is that all the new models are added. 
+This is a simple one liner, the advantage of using modelLookup()$forReg is that all the new models are added. The disadvantage of course is that there is no information about speed, imminent and existing errors and memory requirements. So just passing modNames to an lapply/caret::train function will probably break or never finish due to multiple errors. Here the distinguised ML user has to do some due diligence and prepare and select the best models.
 ```R
 require(caret)
 modNames <- unique(modelLookup()[modelLookup()$forReg,c(1)])
-modNames
+length(modNames); modNames;
 ```
+The caret version 6-058 from late 2015 has around 119 regression models covered. That is quite impressive, not to forget that many of them can be automatically tuned and optimized or merged into ensembles to get better results.
+
+````R
+c("ANFIS", "avNNet", "bag", "bagEarth", "bagEarthGCV", "bartMachine", 
+"bayesglm", "bdk", "blackboost", "Boruta", "brnn", "BstLm", "bstSm", 
+"bstTree", "cforest", "ctree", "ctree2", "cubist", "DENFIS", 
+"dnn", "earth", "elm", "enet", "enpls", "enpls.fs", "evtree", 
+"extraTrees", "FIR.DM", "foba", "FS.HGD", "gam", "gamboost", 
+"gamLoess", "gamSpline", "gaussprLinear", "gaussprPoly", "gaussprRadial", 
+"gbm", "gcvEarth", "GFS.FR.MOGUL", "GFS.LT.RS", "GFS.THRIFT", 
+"glm", "glmboost", "glmnet", "glmStepAIC", "HYFIS", "icr", "kernelpls", 
+"kknn", "knn", "krlsPoly", "krlsRadial", "lars", "lars2", "lasso", 
+"leapBackward", "leapForward", "leapSeq", "lm", "lmStepAIC", 
+"logicBag", "logreg", "M5", "M5Rules", "mlp", "mlpWeightDecay", 
+"neuralnet", "nnet", "nnls", "nodeHarvest", "parRF", "partDSA", 
+"pcaNNet", "pcr", "penalized", "pls", "plsRglm", "ppr", "pythonKnnReg", 
+"qrf", "qrnn", "ranger", "rbf", "rbfDDA", "relaxo", "rf", "rfRules", 
+"ridge", "rknn", "rknnBel", "rlm", "rpart", "rpart2", "rqlasso", 
+"rqnc", "RRF", "RRFglobal", "rvmLinear", "rvmPoly", "rvmRadial", 
+"SBC", "simpls", "spls", "superpc", "svmBoundrangeString", "svmExpoString", 
+"svmLinear", "svmLinear2", "svmPoly", "svmRadial", "svmRadialCost", 
+"svmSpectrumString", "treebag", "widekernelpls", "WM", "xgbLinear", 
+"xgbTree", "xyf")
+```
+
 ---
 
 
