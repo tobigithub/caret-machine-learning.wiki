@@ -35,7 +35,7 @@ Speed, of course using no CV (method none) is the fastest, all others are good o
 ```
 ---
 
-**Apply all six CV-methods in caret** at once
+**Apply all six CV-methods in caretat once** 
 
 Now it maybe interesting to see which CV method performs best or to use benchmarks. One can do that sequentially one-by-one which is easier to understand or in a loop which is more human readable. In R we can also use lapply which returns a list or sapply which returns a matrix. Because the results are rather complicated I prefer loops or sequential code.
 
