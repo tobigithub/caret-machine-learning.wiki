@@ -170,6 +170,8 @@ c("ada", "AdaBag", "AdaBoost.M1", "amdai", "avNNet", "awnb",
 
 Now this is a nifty function because DT is really much better than the archaic R-GUI, of course we can also use R-Studio, but the below examples puts all caret models and parameters to a browsable table and we can sort and copy around. Make sure to install "DT" via install.packages("DT")
 
+![all-caret-models-regression-classification-dt](https://cloud.githubusercontent.com/assets/2569565/11017039/a7ca00ac-8547-11e5-89a5-3b6ee2d8007b.PNG)
+
 ```R
 require(caret)
 # install.packages("DT")
