@@ -94,5 +94,7 @@ So here we have it essentially a way to output all CV methods in a few lines of 
 
 * [trControl](http://www.inside-r.org/packages/cran/caret/docs/trainControl) - documentation of caret CV methods
 
+* [lapply,sapply,mapply](https://nsaunders.wordpress.com/2010/08/20/a-brief-introduction-to-apply-in-r/) - covers apply, eapply, lapply, mapply, rapply, tapply 
+
 **Source code**
 * [caret-cv-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-cv) - examples from the page above
