@@ -22,7 +22,7 @@ mostP <- c("caret", "AppliedPredictiveModeling", "ggplot2",
 install.packages(mostP, dependencies = c("Imports", "Depends", "Suggests"))
 require(caret); sessionInfo();
 ```
-The comfort mode installs the libraries from the caret book and the seven most commonly libraries. It is for those who just want to run a few rf and knn models but are not seriously interested in trying all 200 methods, ensembles, bags and 
+The comfort mode installs the libraries from the caret book and the seven most commonly libraries. It is for those who just want to run a few rf and knn models but are not seriously interested in trying all 200 methods, ensembles, bags and other methods.
 
 ---
 
