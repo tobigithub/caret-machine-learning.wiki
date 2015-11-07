@@ -165,7 +165,9 @@ c("ada", "AdaBag", "AdaBoost.M1", "amdai", "avNNet", "awnb",
 "svmSpectrumString", "tan", "tanSearch", "treebag", "vbmpRadial", 
 "widekernelpls", "wsrf", "xgbLinear", "xgbTree", "xyf")
 ````
+
 ----
+
 ** Output all caret models into web browser via DT **
 
 Now this is a nifty function because DT is really much better than the archaic R-GUI, of course we can also use R-Studio, but the below examples puts all caret models and parameters to a browsable table and we can sort and copy around. Make sure to install "DT" via install.packages("DT")
