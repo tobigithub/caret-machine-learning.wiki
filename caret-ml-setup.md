@@ -165,6 +165,10 @@ c("ada", "AdaBag", "AdaBoost.M1", "amdai", "avNNet", "awnb",
 "svmSpectrumString", "tan", "tanSearch", "treebag", "vbmpRadial", 
 "widekernelpls", "wsrf", "xgbLinear", "xgbTree", "xyf")
 ````
+----
+
+
+
 
 **Additional material**: 
 
