@@ -15,8 +15,10 @@ Some people merge training an test set and just perform cross-validations on the
 | 5   | repeatedcv | fast    | good     | repeated 10–fold cross–validation|
 | 6   | boot       | fast    | ok       | bootstrap                        |
 | 7   | none       | fastest | no       | none                             |
+| 8   | oob        | NA      | NA       | out-of-bag (only for tree models)|
 
-Speed, of course using no CV (method none) is the fastest, all others are good options and always should be enabled. be aware that depending on your settings method LOOCV maybe 40-fold slower than other methods. 
+
+Speed, of course using no CV (method none) is the fastest, all others are good options and always should be enabled. be aware that depending on your settings method LOOCV maybe 40-fold slower than other methods. There is also method oob but only for random forest, bagged trees, bagged earth, bagged flexible discriminant analysis, or conditional tree forest models.
 
 ----
 **Simple example caret cross-validation methods**
@@ -89,6 +91,8 @@ So here we have it essentially a way to output all CV methods in a few lines of 
 * [04_Over_Fitting.R](https://github.com/cran/AppliedPredictiveModeling/blob/master/inst/chapters/04_Over_Fitting.R) - chapter 4 from the caret book, beware example is rather large
 
 * [lapply, sapply](http://www.ats.ucla.edu/stat/r/library/advanced_function_r.htm) - its a loooop (in C/C++). Explanations of apply, lapply, sapply, mapply, tapply and so on.
+
+* [trControl](http://www.inside-r.org/packages/cran/caret/docs/trainControl) - documentation of caret CV methods
 
 **Source code**
 * [caret-cv-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-cv) - examples from the page above
