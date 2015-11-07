@@ -166,7 +166,40 @@ c("ada", "AdaBag", "AdaBoost.M1", "amdai", "avNNet", "awnb",
 "widekernelpls", "wsrf", "xgbLinear", "xgbTree", "xyf")
 ````
 ----
+** Output all caret models into web browser via DT **
 
+Now this is a nifty function because DT is really much better than the archaic R-GUI, of course we can also use R-Studio, but the below examples puts all caret models and parameters to a browsable table and we can sort and copy around. Make sure to install "DT" via install.packages("DT")
+
+```R
+require(caret)
+# install.packages("DT")
+require(DT)
+modelLookup()
+
+#length of models in function
+MAX = dim(modelLookup())[1];
+#perform model Lookup
+caretModels <- modelLookup()
+#coerce into dataframe for web output
+caretModels <- as.data.frame(caretModels)
+class(caretModels)
+
+# call web output with correct column names
+datatable(caretModels,  options = list(
+ 		columnDefs = list(list(className = 'dt-left', targets = c(0,1,2,3,4,5,6))),
+ 		pageLength = MAX,
+   		order = list(list(0, 'asc'))),
+ 		colnames = c('Num','model',' parameter', 'label', 'forReg', 'forClass',' probModel'),
+ 	        caption = paste('Caret models for regression and classification',Sys.time()),
+ 	        class = 'cell-border stripe')  %>% 	       
+ 	            formatStyle(2,
+ 		    background = styleColorBar(1, 'steelblue'),
+ 		    backgroundSize = '100% 90%',
+ 		    backgroundRepeat = 'no-repeat',
+ 		    backgroundPosition = 'center'
+)
+ 
+```
 
 
 
