@@ -98,8 +98,9 @@ datatable(df1,  options = list(
 		    backgroundRepeat = 'no-repeat',
 		    backgroundPosition = 'center'
 )
-
 ```
+
+---
 
 **Plot observed vs predicted values in regression**
 
