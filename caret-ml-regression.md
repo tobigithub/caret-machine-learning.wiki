@@ -3,14 +3,15 @@
 
 **Apply all caret models to a regression problem**
 
-
 ```R
 
 ```
 
 **Plot observed vs predicted values in regression**
 
-This is an example from the caret manual which compares two models and plots observed-vs-predicted values for each of them. First a CART model is trained and then a PLS model. 
+This is an example from the caret manual which compares two models and plots observed-vs-predicted values for each of them. First a CART model is trained and then a PLS model. Both of the models are compared and predicted vs observed results are printed for the test and training set using the caret function
+ 
+![caret-plotobsvspred](https://cloud.githubusercontent.com/assets/2569565/11019132/066f287e-859f-11e5-9a36-bf46f50ce892.PNG)
 
 ```R
 require(caret)
@@ -34,8 +35,7 @@ predVals <- extractPrediction(list(rpartFit, plsFit),
 plotObsVsPred(predVals)
 
 ````
-eXtreme Gradient Boosting
-Radial Basis Function Kernel Regularized Least Squares
+ 
 
 ----
 
