@@ -9,6 +9,7 @@ The higher R^2 the better (1 = best) and the lower the RMSE (0 = best) the bette
 
 Most people who use caret for the first time want to apply multiple models to figure out which model performs the best. The example below applies all working (Nov 2015) models to the small cars dataset and compares R^2 and RMSE. The results are then conveniently exported to the active web browser using library(DT). The data table can be sorted according to performance measures (r2 and rmse) and exported to spreadsheet software.
 
+![caret-compare-all-regression-models](https://cloud.githubusercontent.com/assets/2569565/11019134/21f38af4-859f-11e5-8bbc-497eccfdd1ad.PNG)
 
 ```R
 # load caret and DT the cars data set
