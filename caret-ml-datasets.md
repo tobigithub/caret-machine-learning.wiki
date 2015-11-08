@@ -3,7 +3,7 @@ Generally it is important to know first if the data set is geared towards classi
 
 ----
 
----R
+```R
 # load the dataset
 data(iris)
 # get the dimension of the dataset
