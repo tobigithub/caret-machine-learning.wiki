@@ -3,6 +3,8 @@ Generally it is important to know first if the data set is geared towards classi
 
 ----
 
+**Quick instructions to work with the data sets**
+
 ```R
 # load the dataset
 data(iris)
@@ -32,8 +34,16 @@ str(iris)
 ```R
 # load the package that contains the data
 require(caret)
-# load the data set
+# load the mdrr regression data set 
 data(mdrr)
+# view y-factor (View(mdrr) does not work)
+View(mdrrClass)
+# get dimension of mdrrClass
+length(mdrrClass)
+## [1] 528
+dim(mdrrDescr)
+## [1] 528 342
+
 ````
 
 ---
