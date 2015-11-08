@@ -1,9 +1,14 @@
  
-**Regressions**. Most people who use caret want to apply multiple models to figure out which model performs the best. There are a number of performance measures to evaluate linear and non-linear regressions. The most common ones are [R^2](https://en.wikipedia.org/wiki/Goodness_of_fit) (squared correlation coefficient) and RMSE (root mean square error). The higher R^2 the better (1 = best) and the lower the RMSE (0 = best) the better. Because some models are slow and use lots of memory they can/shall be excluded. It is also recommended to perform a visualization of observed vs predicted values and to perform a residual analysis to detect outliers or other abnormalities.
+In regression analysis a dependent variable (y) is determined by number of independent predictor variables (x1,x2,x3) which are associated by a linear or non-linear function. There are a number of performance measures to evaluate linear and non-linear regressions. The most common ones are [R^2](https://en.wikipedia.org/wiki/Goodness_of_fit) (squared correlation coefficient) and RMSE (root mean square error). 
+
+The higher R^2 the better (1 = best) and the lower the RMSE (0 = best) the better. Because some models are slow and use lots of memory they can/shall be excluded. It is also recommended to perform a visualization of observed vs predicted values and to perform a residual analysis to detect outliers or other abnormalities.
 
 ---
 
 **Apply all caret models to a regression problem**
+
+Most people who use caret for the first time want to apply multiple models to figure out which model performs the best. The example below applies all working (Nov 2015) models to the small cars dataset and compares R^2 and RMSE. The results are then conveniently exported to the active web browser using library(DT). The data table can be sorted according to performance measures (r2 and rmse) and exported to spreadsheet software.
+
 
 ```R
 # load caret and DT the cars data set
