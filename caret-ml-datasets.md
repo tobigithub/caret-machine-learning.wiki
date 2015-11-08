@@ -7,6 +7,6 @@ Generally it is important to know first if the data set is geared towards classi
 
 **LINKS**
 
-* [mlbench](https://cran.r-project.org/web/packages/mlbench/index.html) - R mlbench package which covers many data sets
+* [mlbench data sets](https://cran.r-project.org/web/packages/mlbench/index.html) - R mlbench package which covers many data sets
 * [caret data sets](https://cran.r-project.org/web/packages/caret/caret.pdf) - R caret PDF contains detailed info about the caret specific sets
 * [UCI sets](https://archive.ics.uci.edu/ml/datasets.html) - general collection (many already converted to R)
