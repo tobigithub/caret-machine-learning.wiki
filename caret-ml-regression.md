@@ -14,6 +14,9 @@ Most people who use caret for the first time want to apply multiple models to fi
 # load caret and DT the cars data set
 require(caret); require(DT);  data(cars);
 
+# get all model names just as example (we only use fast ones)
+m <- unique(modelLookup()[modelLookup()$forReg,c(1)])
+
 # fill variable m with the working models  
 m <- c("avNNet", "bagEarth", "bagEarthGCV", 
 "bayesglm", "bdk", "blackboost", "Boruta", "brnn", "BstLm" , 
