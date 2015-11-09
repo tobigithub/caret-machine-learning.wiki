@@ -5,6 +5,8 @@ Generally it is important to know first if the data set is geared towards classi
 
 **Example data sets and their dimensions and use** [View/Download](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-datasets/caret-MS-datasets.csv)
 
+I recommend the above View/Download button to see the above *.csv datasets, the markdown table below is sub-par.
+
 | Num | Data set                           | library    | Reg/Class | Y-target            | X-input            | Dimension   | Design      |
 |-----|------------------------------------|------------|-----------|---------------------|--------------------|-------------|-------------|
 | 1   | data(iris)                         | R          | Class     | Species             | remaining data     | 150 x 5     | multi class |
