@@ -3,6 +3,24 @@ Generally it is important to know first if the data set is geared towards classi
 
 ----
 
+**Show all available data sets loaded**
+
+````R
+# show all available data sets installed
+library(caret); library(datasets); library(AppliedPredictiveModeling); library(mlbench); data();
+
+# Data sets in package ‘AppliedPredictiveModeling’:
+# ChemicalManufacturingProcess                          Chemical Manufacturing Process Data
+# abalone                                               Abalone Data
+# bio (hepatic)                                         Hepatic Injury Data
+# cars2012 (FuelEconomy)                                Fuel Economy Data
+# chem (hepatic)                                        Hepatic Injury Data
+# classes (twoClassData)                                Two Class Example Data
+# concrete                                              Compressive Strength of Concrete from Yeh (1998)
+# ...
+````
+
+---
 **Quick instructions to work with the data sets**
 
 ```R
