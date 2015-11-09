@@ -5,7 +5,7 @@ Generally it is important to know first if the data set is geared towards classi
 
 **Example data sets and their dimensions and use** [View/Download](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-datasets/caret-MS-datasets.csv)
 
-I recommend the above View/Download button to see the above *.csv datasets, the markdown table below is sub-par. Anyway here it goes, check the dimensions to select fast/slow datasets.
+I recommend the above View/Download button to see the *.csv datasets, the markdown table below is sub-par. Anyway here it goes, check the dimensions to select fast/slow datasets.
 
 | Num | Data set                           | library    | Reg/Class | Y-target            | X-input            | Dimension   | Design      |
 |-----|------------------------------------|------------|-----------|---------------------|--------------------|-------------|-------------|
