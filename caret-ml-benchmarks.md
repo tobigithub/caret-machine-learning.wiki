@@ -9,3 +9,5 @@ Benchmarks of machine learning algorithms are the salt in the soup of ML. Benchm
 * [szilard/benchm-ml](https://github.com/szilard/benchm-ml) - github for scalability, speed and accuracy of machine learning libraries for binary classification including a 10 million data set
 
 * [Delgado paper](http://jmlr.org/papers/v15/delgado14a.html) - Do we Need Hundreds of Classifiers to Solve Real World Classification Problems? 
+
+* [Classifier geometry](http://www.win-vector.com/blog/2014/12/the-geometry-of-classifiers/) - comments on Delgado paper
