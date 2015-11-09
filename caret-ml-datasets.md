@@ -3,7 +3,7 @@ Generally it is important to know first if the data set is geared towards classi
 
 ----
 
-**Example data sets and their dimensions and use**
+**Example data sets and their dimensions and use** [View/Download](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-datasets/caret-MS-datasets.csv)
 
 | Num | Data set                           | library    | Reg/Class | Y-target            | X-input            | Dimension   | Design      |
 |-----|------------------------------------|------------|-----------|---------------------|--------------------|-------------|-------------|
@@ -104,6 +104,10 @@ dim(mdrrDescr)
 ````
 
 ---
+
+**Code**
+
+* [ML data sets](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-datasets/caret-MS-datasets.csv) - view some important ML datasets and their dimensions.
 
 **LINKS**
 
