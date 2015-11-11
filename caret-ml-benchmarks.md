@@ -11,3 +11,7 @@ Benchmarks of machine learning algorithms are the salt in the soup of ML. Benchm
 * [Delgado paper](http://jmlr.org/papers/v15/delgado14a.html) - Do we Need Hundreds of Classifiers to Solve Real World Classification Problems? 
 
 * [Classifier geometry](http://www.win-vector.com/blog/2014/12/the-geometry-of-classifiers/) - comments on Delgado paper
+
+
+* [Benchmark RF](http://www.r-bloggers.com/benchmarking-random-forest-implementations/) - comparison of large memory problems
+
