@@ -1,4 +1,4 @@
-Benchmarks of machine learning algorithms are the salt in the soup of ML. Benchmarks measure the accuracy, the prediction error, execution times and memory requirements and evaluate which algorithms performs best for a given purpose. For example an algorithm could provide superior accuracy with 99.99% but would take years or millions of CPU hours to finish. Such an algorithm is useless for average practical purposes. An algorithm with 95% accuracy but few hours of computation would be acceptable. To cut things short, there needs to be a balance between all required measures. 
+Benchmarks of machine learning algorithms are the salt in the soup of ML. Benchmarks measure the accuracy, the prediction error, execution times and memory requirements and evaluate which algorithms performs best for a given purpose. For example an algorithm could provide superior accuracy with 99.99% but would take years or millions of CPU hours to finish, but such an algorithm is useless for average practical purposes. An algorithm with 95% accuracy but few hours of computation would be acceptable. To cut things short, there needs to be a balance between all required measures. 
 
 ----
 
