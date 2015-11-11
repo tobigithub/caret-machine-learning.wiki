@@ -2,7 +2,7 @@
 *  caret-ML [Overview] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-overview)
 *  caret-ML [Setups] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-setup)
 *  caret-ML [Data sets] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-datasets)
-*  caret-Ml [Pre-process] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-preprocess)
+*  caret-ML [Pre-process] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-preprocess)
 *  caret-ML [Examples] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Cross-validations] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-cv)
 *  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
