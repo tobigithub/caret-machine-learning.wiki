@@ -8,7 +8,7 @@ This [caret machine learning](https://github.com/tobigithub/caret-machine-learni
 *  caret-ML [Cross-validations] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-cv)
 *  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
 *  caret-ML [Regression] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-regression)
-*  caret-ML [Benchmarks (na)] (https://github.com/tobigithub/caret-machine-learning/wiki)
+*  caret-ML [Benchmarks] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-benchmarks)
 *  caret-ML [Examples (na)] (https://github.com/tobigithub/caret-machine-learning/wiki)
 *  caret-ML [Links and Blogs] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-links)
 
