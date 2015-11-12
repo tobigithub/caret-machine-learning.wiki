@@ -1,10 +1,9 @@
 **Books**
 
-* **[]()** - TEXT
+* **[](http://link.springer.com/book/10.1007/978-1-4614-6849-3)** - By Max Kuhn and Kjell Johnson, this is practically the compendium for the caret package (besides the original caret WIKI)
 
 * **[Practical Data Science with R ](https://www.manning.com/books/practical-data-science-with-r)** - By Nina Zumel and John Mount
 
-* **[]()** - TEXT
  
 ----
 
