@@ -17,7 +17,7 @@
 
 * [StackExchange] (http://stackexchange.com/search?q=caret+train) - A search for "caret train" on StackExchange  
 
-* [TEXT] (https://) - An text  
+* [Will your model work] (http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/) - WinVector blog post about scoring ML models
 
 * [TEXT] (https://) - An text  
 
@@ -25,9 +25,9 @@
 
 **Code and examples**
 
-* [TEXT] (https://) - An text  
-
 * [WinVector Book] (https://github.com/WinVector/zmPDSwR/tree/master/CodeExamples) - Code for the book Practical Data Science with R 
+
+* [TEXT] (https://) - An text  
 
 * [TEXT] (https://) - An text  
 
