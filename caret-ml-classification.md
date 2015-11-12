@@ -1,4 +1,4 @@
-The coverage of 
+The caret package covers methods for binary classification as well as multi-class approaches. Commonly uses performance measures are Accuracy (the higher the better), Accuracy standard deviation (the lower the better) and the Kappa value (the higher the better). 
 
 
 ----
