@@ -12,13 +12,11 @@
 
 * [ML Mastery] (http://machinelearningmastery.com/start-here/) - An very informative ML blog covering useful examples including caret, WEKA, Azure and others  
 
-* [TEXT] (https://) - An text  
+* [TensorFlow@Wired] (http://www.wired.com/2015/11/google-open-sources-its-artificial-intelligence-engine/) - An article on Wired about TensorFlow (no Windows implementation yet).  
 
- 
+* [StackOverFlow] (http://stackoverflow.com/search?q=caret+train) - A search for "caret train" on StackOverFlow  
 
-* [TEXT] (https://) - An text  
-
-* [TEXT] (https://) - An text  
+* [StackExchange] (http://stackexchange.com/search?q=caret+train) - A search for "caret train" on StackExchange  
 
 * [TEXT] (https://) - An text  
 
