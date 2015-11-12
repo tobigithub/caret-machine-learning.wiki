@@ -14,7 +14,7 @@ Source code link below on the bottom.
 ----
 **Source code**
 
-*[caret-class-all](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-classification) - Source codes for all automated classification models.
+* [caret-class-all](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-classification) - Source codes for all automated classification models.
 
 **Links:**
 
