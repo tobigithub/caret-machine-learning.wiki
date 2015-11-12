@@ -2,10 +2,23 @@ The caret package [pre-processing methods](http://topepo.github.io/caret/preproc
 
 ---
 
+**Available caret pre-processing commands**
+
+| Num | Command            | Task                         | Use                               |
+|-----|--------------------|------------------------------|-----------------------------------|
+| 1   | dummyVars ()       | Dummy Variables              | shorten training time             |
+| 2   | nearZeroVar()      | remove zero variance vars    | avoid training failures           |
+| 3   | cor()              | Remove correlated predictors | improve accuracy, faster training |
+| 4   | findCorrelation()  | Remove correlated predictors | improve accuracy, faster training |
+| 5   | findLinearCombos() | Find linear combinations     | remove rank deficiencies          |
+| 6   | preProcess()       | Centering and Scaling        | improve accuracy, faster training |
+| 7   | preProcess()       | Imputation                   | avoid training failures           |
+| 8   | preProcess()       | Transforming                 | shorten training time             |
+| 9   | classDist()        | Class Distance Calculations  | usage for non-linear models       |
 ---
 
 Links
 
-* [Center&Scale SVM](http://joelcarlson.me/2015/08/18/CentreScale/) - story about sentering and scaling an SVM
+* [Center&Scale SVM](http://joelcarlson.me/2015/08/18/CentreScale/) - story about centering and scaling an SVM
 
 
