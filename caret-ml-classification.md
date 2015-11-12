@@ -3,6 +3,14 @@ The caret package covers around 160 methods for binary and multi-class classific
 It is important to understand that many algorithms do not behave deterministic, they may be fast with many cases, but slow with a few. Or they may require exponential computational times when using grid tuning. They may break in case of zero variance variables or require extensive feature selection. Short, many algorithms are not ready for prime time and may need extensive preprocessing. Generally it is recommended to benchmark and compare algorithms against each other with increasing matrix size. Plus, with each package update libraries may break or stop functioning. Here extensive [unit testing](https://www.google.com/?gws_rd=ssl#q=unit+testing+in+R) maybe required. The caret package has inbuilt test methods on Github, however they can only cover a small subset of artificial data sets.
 
 ----
+**Comparison of all fast/working caret models**
+The below picture shows the comparison of all classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). 
+
+
+![all-caret-models-diabetes-classification](https://cloud.githubusercontent.com/assets/2569565/11125010/7db7d6d0-891c-11e5-9409-290d9cc37dcd.PNG)
+
+
+----
 
 Links:
 
