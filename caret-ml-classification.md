@@ -4,14 +4,17 @@ It is important to understand that many algorithms do not behave deterministic, 
 
 ----
 **Comparison of all fast/working caret models**
-The below picture shows the comparison of all classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). 
 
+The below picture shows the training comparison of all 116 classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). We can see that some models run 200-times slower than rf and do not provide any batter accuracy. All models were used with standard settings and there seems to be more room for grid tuning. Also these values are just training values with the .632 bootstrap and were not yet used for model prediction.
 
 ![all-caret-models-diabetes-classification](https://cloud.githubusercontent.com/assets/2569565/11125010/7db7d6d0-891c-11e5-9409-290d9cc37dcd.PNG)
 
-
+Source code link below on the bottom.
 ----
+**Source code**
 
-Links:
+*[caret-class-all](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-classification) - Source codes for all automated classification models.
+
+**Links:**
 
 * [Kappa value](http://epiville.ccnmtl.columbia.edu/popup/how_to_calculate_kappa.html) - explanation of kappa value from clinical statistics
