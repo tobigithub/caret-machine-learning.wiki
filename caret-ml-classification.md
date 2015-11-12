@@ -10,6 +10,7 @@ The below picture shows the training comparison of all 116 classification models
 ![all-caret-models-diabetes-classification](https://cloud.githubusercontent.com/assets/2569565/11125010/7db7d6d0-891c-11e5-9409-290d9cc37dcd.PNG)
 
 Source code link below on the bottom.
+
 ----
 **Source code**
 
