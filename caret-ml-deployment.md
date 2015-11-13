@@ -9,3 +9,6 @@ Few ML programs have solutions to deploy code in different languages. The most c
 * [jpmml-r](https://github.com/jpmml/jpmml-r) - A Java based PMML converter
 * [qsar.io](https://github.com/vruusmann/qsar.io) - A QSAR example for PPML deployment
 
+**Code examples**
+
+* [PMML & caret](https://github.com/search?l=r&q=PMML+caret&type=Code&utf8=%E2%9C%93) - github search on PMML and caret
