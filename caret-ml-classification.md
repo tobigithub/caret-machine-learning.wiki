@@ -3,6 +3,27 @@ The caret package covers around 160 methods for binary and multi-class classific
 It is important to understand that many algorithms do not behave deterministic, they may be fast with many cases, but slow with a few. Or they may require exponential computational times when using grid tuning. They may break in case of zero variance variables or require extensive feature selection. Short, many algorithms are not ready for prime time and may need extensive preprocessing. Generally it is recommended to benchmark and compare algorithms against each other with increasing matrix size. Plus, with each package update libraries may break or stop functioning. Here extensive [unit testing](https://www.google.com/?gws_rd=ssl#q=unit+testing+in+R) maybe required. The caret package has inbuilt test methods on Github, however they can only cover a small subset of artificial data sets.
 
 ----
+
+Classification performance measures (besides time and memory) are listed in the table below. Many of them can be easily called via caret functions.
+
+| Performance measures                   | Calculation              |
+|----------------------------------------|--------------------------|
+| false positive values (FP)             | input                    |
+| false negative values (FN)             | input                    |
+| true positive values (TP)              | input                    |
+| true negative values (TN)              | input                    |
+| Sensitivity/Recall (true pos rate) [%] | TP/(TP+FN)*100%          |
+| Specificity (true neg rate) [%]        | TN/(FP+TN)*100%          |
+| Predicitive accuracy [%]               | TP+TN/(TP+TN+FP+FN)*100% |
+| False positive rate                    | FP/(FP+TN)               |
+| False negative rate                    | FN/(TP+FN)               |
+| False discovery rate                   | FP/(TP+FN)               |
+| Precision (pos pred val) (PPV)         | TP / (TP + FP)           |
+| Negative predictive value (NPV)        | TN / (TN + FN)           |
+| Matthews correlation coefficient       | too complex              |
+| Kappa value                            | NA                       |
+
+----
 **Comparison of all fast/working caret models**
 
 The below picture shows the training comparison of all 116 classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). We can see that some models run 200-times slower than rf and do not provide any batter accuracy. All models were used with standard settings and there seems to be more room for grid tuning. Also these values are just training values with the .632 bootstrap and were not yet used for model prediction. 
