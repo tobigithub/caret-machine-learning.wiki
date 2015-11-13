@@ -5,6 +5,7 @@ It is important to understand that many algorithms do not behave deterministic, 
 ----
 
 **Classification performance measures **
+
 (besides time and memory) are listed in the table below. Many of them can be easily called via caret functions.
 
 | Performance measures                   | Calculation              |
