@@ -10,6 +10,7 @@ This [caret machine learning](https://github.com/tobigithub/caret-machine-learni
 *  caret-ML [Regression] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-regression)
 *  caret-ML [Classification] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-classification)
 *  caret-ML [Benchmarks] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-benchmarks)
+*  caret-ML [Deployment] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-deployment)
 *  caret-ML [Links and Blogs] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-links)
 
  
