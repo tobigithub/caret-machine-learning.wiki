@@ -5,7 +5,8 @@ Methods such as bagging, boosting, stacking and voting (BBSV) belong to [ensembl
 Links
 
 * [Ensembles](https://en.wikipedia.org/wiki/Ensemble_learning) - Ensemble techniques on WIKIPedia
-* [caretEnsemble](https://github.com/zachmayer/caretEnsemble) - caretEnsemble by Zach Mayer 
+* [](http://www.scholarpedia.org/article/Ensemble_learning) - Ensemble techniques on ScholarPedia
+* [caretEnsemble](https://github.com/zachmayer/caretEnsemble) - caretEnsemble by Zach Mayer on GitHub
 
 
 
