@@ -8,4 +8,5 @@
 *  caret-ML [Classification] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-classification)
 *  caret-ML [Parallel] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-parallel)
 *  caret-ML [Benchmarks] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-benchmarks)
+*  caret-ML [Deployment] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-deployment)
 *  caret-ML [Links and blogs] (https://github.com/tobigithub/caret-machine-learning/wiki/caret-ml-links)
