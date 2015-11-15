@@ -26,10 +26,9 @@ These measures are listed in the table below (besides time and memory). Many of 
 | Kappa value                            | NA                       |
 
 ----
-**Comparison of all fast/working caret models**
+**Automatic comparison of all fast/working caret models**
 
-The below picture shows the training comparison of all 116 classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). We can see that some models run 200-times slower than rf and do not provide any better accuracy. All models were used with standard settings and there seems to be more room for grid tuning. Also these values are just training values with the .632 bootstrap and were not yet used for model prediction. 
-See [all results](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-classification/caret-all-binary-class-PimaIndiansDiabetes.csv).
+The below picture shows the training comparison of all 116 classification models in caret that worked with the PimaIndiansDiabetes set from library(mlbench). Runtime was around three hours on a four core system (4.2 Ghz). We can see that some models run 200-times slower than rf and do not provide any better accuracy. All models were used with standard settings and there seems to be more room for grid tuning. Also these values are just training values with the .632 bootstrap and were not yet used for model prediction. The data is presented as sortable DT table in the browser. See [all results](https://github.com/tobigithub/caret-machine-learning/blob/master/caret-classification/caret-all-binary-class-PimaIndiansDiabetes.csv) and download [source](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-classification).
 
 ![all-caret-models-diabetes-classification](https://cloud.githubusercontent.com/assets/2569565/11125010/7db7d6d0-891c-11e5-9409-290d9cc37dcd.PNG)
 
