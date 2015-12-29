@@ -17,3 +17,5 @@ The caret package does not discriminate, functions are included no matter how sl
 
 * [Benchmark RF](http://www.r-bloggers.com/benchmarking-random-forest-implementations/) - comparison of large memory problems
 
+* [caret regression bench] (http://technologyhyperboles.blogspot.it/2014/09/comparing-r-caret-models-in-action-and.html) - comparison of caret models for solubility calculation; Does model accuracy always matter more than scalability? [Code on RPub] (http://rpubs.com/Isaac/caret_reg)
+
