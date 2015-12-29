@@ -19,7 +19,7 @@
 
 * [Will your model work] (http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/) - WinVector blog post about scoring ML models
 
-* [MLR.org] (https://mlr-org.github.io/mlr-tutorial/devel/html/index.html) - A unified machine learning framework for R [Code] (https://github.com/mlr-org/mlr)
+* [MLR.org] (https://mlr-org.github.io/mlr-tutorial/devel/html/index.html) - A unified machine learning framework for R with [GithHub code] (https://github.com/mlr-org/mlr)
 
 ---
 
