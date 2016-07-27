@@ -101,10 +101,10 @@ registerDoSEQ()
 ````
 ---
 
-The use of parallelism is especially important when using multiple caret models. Alltough we can execute those in classical loops we can also use lapply and sapply (vector and matrix operations) in R. The example code below applies the five models "qrf","xgbTree","rknn","knn","rf" and compares them in terms of regression goodness-of-fit R2 and RMSE errors. So we can quicly see the "rf" is not the best method to use, but xgbTree or eXtreme Gradient Boosting gives a better result for training. Of course we would need to validate the results with a split-set or holdout-set to come to a final conclusion. The disadvantage of using lapply/sapply is the somewhat complicated error handling in R. Using many different models will certainly bring up errors and warnings, package updates may break code so this is only given as a quick-and-dirty code snippet. 
+The use of parallelism is especially important when using multiple caret models. Alltough we can execute those in classical loops we can also use lapply and sapply (vector and matrix operations) in R. The example code below applies the four models "qrf","xgbTree","knn","rf" and compares them in terms of regression goodness-of-fit R2 and RMSE errors. So we can quicly see the "rf" is not the best method to use, but xgbTree or eXtreme Gradient Boosting gives a better result for training. Of course we would need to validate the results with a split-set or holdout-set to come to a final conclusion. The disadvantage of using lapply/sapply is the somewhat complicated error handling in R. Using many different models will certainly bring up errors and warnings, package updates may break code so this is only given as a quick-and-dirty code snippet. 
 
 ```R
-require(caret); data(BloodBrain); m <- c("qrf","xgbTree","rknn","knn","rf");
+require(caret); data(BloodBrain); m <- c("qrf","xgbTree","knn","rf");
 library(doParallel); cl <- makeCluster(8); registerDoParallel(cl)
   
   # seeds required for reproducible methods
@@ -126,7 +126,6 @@ stopCluster(cl); registerDoSEQ();
 #model     R^2           RMSE
 #qrf       0.5861108     0.5120318 
 #xgbTree   0.6129255     0.4858211 
-#rknn      0.4351047     0.5941893 
 #knn       0.3736528     0.6185242 
 #rf        0.6037442     0.493395 
 ```
