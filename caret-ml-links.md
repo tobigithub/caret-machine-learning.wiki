@@ -27,7 +27,7 @@
 
 * [WinVector Book] (https://github.com/WinVector/zmPDSwR/tree/master/CodeExamples) - Code for the book Practical Data Science with R 
 
-* [TEXT] (https://) - An text  
+* [MLViS] (https://github.com/selcukorkmaz/MLViS) - A ML framework with shiny [Online](http://www.biosoft.hacettepe.edu.tr/MLViS/)
 
 * [TEXT] (https://) - An text  
 
