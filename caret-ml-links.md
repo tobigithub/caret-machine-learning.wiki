@@ -29,6 +29,4 @@
 
 * [MLViS] (https://github.com/selcukorkmaz/MLViS) - A ML framework with shiny [Online](http://www.biosoft.hacettepe.edu.tr/MLViS/)
 
-* [TEXT] (https://) - An text  
-
-* [TEXT] (https://) - An text  
+ 
