@@ -210,15 +210,15 @@ datatable(caretModels,  options = list(
 
 **Additional material**: 
 
-* [caret on CRAN] (https://cran.r-project.org/web/packages/caret/index.html) - download latest binaries of caret
-* [R dependencies] (http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) - dependencies of popular packages
+* [caret on CRAN](https://cran.r-project.org/web/packages/caret/index.html) - download latest binaries of caret
+* [R dependencies](http://blog.revolutionanalytics.com/2014/07/dependencies-of-popular-r-packages.html) - dependencies of popular packages
 
 
 **Source code**: 
 
-* [caret-setup-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup)
-* [caret updates] (https://github.com/topepo/caret/blob/master/release_process/update_pkgs.R)
-* [miniCRAN] (https://github.com/RevolutionAnalytics/miniCRAN)
+* [caret-setup-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup)
+* [caret updates](https://github.com/topepo/caret/blob/master/release_process/update_pkgs.R)
+* [miniCRAN](https://github.com/RevolutionAnalytics/miniCRAN)
 
 ----
 
