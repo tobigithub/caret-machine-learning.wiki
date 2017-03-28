@@ -9,24 +9,24 @@
 
 **Blogs and Links**
 
-* [ML Mastery] (http://machinelearningmastery.com/start-here/) - An very informative ML blog covering useful examples including caret, WEKA, Azure and others  
+* [ML Mastery](http://machinelearningmastery.com/start-here/) - An very informative ML blog covering useful examples including caret, WEKA, Azure and others  
 
-* [TensorFlow@Wired] (http://www.wired.com/2015/11/google-open-sources-its-artificial-intelligence-engine/) - An article on Wired about TensorFlow (no Windows implementation yet).  
+* [TensorFlow@Wired](http://www.wired.com/2015/11/google-open-sources-its-artificial-intelligence-engine/) - An article on Wired about TensorFlow (no Windows implementation yet).  
 
-* [StackOverFlow] (http://stackoverflow.com/search?q=caret+train) - A search for "caret train" on StackOverFlow  
+* [StackOverFlow](http://stackoverflow.com/search?q=caret+train) - A search for "caret train" on StackOverFlow  
 
-* [StackExchange] (http://stackexchange.com/search?q=caret+train) - A search for "caret train" on StackExchange  
+* [StackExchange](http://stackexchange.com/search?q=caret+train) - A search for "caret train" on StackExchange  
 
-* [Will your model work] (http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/) - WinVector blog post about scoring ML models
+* [Will your model work](http://www.win-vector.com/blog/2015/09/isyourmodelgoingtowork/) - WinVector blog post about scoring ML models
 
-* [MLR.org] (https://mlr-org.github.io/mlr-tutorial/devel/html/index.html) - A unified machine learning framework for R with [GithHub code] (https://github.com/mlr-org/mlr)
+* [MLR.org](https://mlr-org.github.io/mlr-tutorial/devel/html/index.html) - A unified machine learning framework for R with [GithHub code](https://github.com/mlr-org/mlr)
 
 ---
 
 **Code and examples**
 
-* [WinVector Book] (https://github.com/WinVector/zmPDSwR/tree/master/CodeExamples) - Code for the book Practical Data Science with R 
+* [WinVector Book](https://github.com/WinVector/zmPDSwR/tree/master/CodeExamples) - Code for the book Practical Data Science with R 
 
-* [MLViS] (https://github.com/selcukorkmaz/MLViS) - A ML framework with shiny [Online](http://www.biosoft.hacettepe.edu.tr/MLViS/)
+* [MLViS](https://github.com/selcukorkmaz/MLViS) - A ML framework with shiny [Online](http://www.biosoft.hacettepe.edu.tr/MLViS/)
 
  
