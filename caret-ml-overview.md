@@ -221,11 +221,11 @@ Every week new ML methods are integrated, there is no discrimination, fast/slow,
 
 **Additional material**: 
 
-* [R parallel] (https://topepo.github.io/caret/modelList.html) - available R models in caret (online)
-* [caret info] (http://machinelearningmastery.com/caret-r-package-for-applied-predictive-modeling/) - more info about caret features and interview with Max Kuhn
+* [R parallel](https://topepo.github.io/caret/modelList.html) - available R models in caret (online)
+* [caret info](http://machinelearningmastery.com/caret-r-package-for-applied-predictive-modeling/) - more info about caret features and interview with Max Kuhn
 
 **Source code**: 
 
-*  [caret-setup] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup) - the caret_6.0-58 model list as CSV file
+*  [caret-setup](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-setup) - the caret_6.0-58 model list as CSV file
 
 ----
