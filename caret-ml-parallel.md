@@ -134,15 +134,15 @@ stopCluster(cl); registerDoSEQ();
 
 **Additional material**: 
 
-* [R parallel] (https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
-* [caret WIKI] (http://topepo.github.io/caret/parallel.html) - original caret parallel page
-* [H2O] (http://h2o.ai/) - H2O.ai - Fast Scalable Machine Learning also exploits parallelism
-* [Formulize] (http://www.nutonian.com/) - nutonian Formulize uses parallel genetic algorithms and cloud computing
-* [cubist examples] (http://www.r-bloggers.com/ensemble-learning-with-cubist-model/) - parallel ensemble
-* [Workstations] (http://www.thinkmate.com/systems/workstations/hpx) - Workstations for machine learning
+* [R parallel](https://github.com/tobigithub/R-parallel/wiki) - available R parallel packages 
+* [caret WIKI](http://topepo.github.io/caret/parallel.html) - original caret parallel page
+* [H2O](http://h2o.ai/) - H2O.ai - Fast Scalable Machine Learning also exploits parallelism
+* [Formulize](http://www.nutonian.com/) - nutonian Formulize uses parallel genetic algorithms and cloud computing
+* [cubist examples](http://www.r-bloggers.com/ensemble-learning-with-cubist-model/) - parallel ensemble
+* [Workstations](http://www.thinkmate.com/systems/workstations/hpx) - Workstations for machine learning
 
 **Source code**: 
 
-*  [caret-parallel-examples] (https://github.com/tobigithub/caret-machine-learning/tree/master/caret-parallel)
+*  [caret-parallel-examples](https://github.com/tobigithub/caret-machine-learning/tree/master/caret-parallel)
 
 ----
