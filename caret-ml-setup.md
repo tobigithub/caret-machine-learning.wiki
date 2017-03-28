@@ -60,7 +60,7 @@ source("http://bioconductor.org/biocLite.R")
 biocLite()
 biocLite(c("gpls", "logicFS", "vbmp"))
 ### END
-```
+````
 The deLuxe mode is the **recommended mode** for the caret installation. It will take care of over 765 packages installed, however in good old R manner, things can break at any given time. For example under Windows there is a DLL load limit, packages that contain bugs or erroneous code may break when loading a package. During install certain packages maybe overwritten or can not be overwritten so that additional may errors occur. The deLuxe mode is not for updating packages which requires checking installed and new packages.
 
 ---
@@ -99,7 +99,7 @@ This is a simple one liner, the advantage of using modelLookup()$forReg is that 
 require(caret)
 modNames <- unique(modelLookup()[modelLookup()$forReg,c(1)])
 length(modNames); modNames;
-```
+````
 The caret version 6-058 from late 2015 has around 119 regression models covered. That is quite impressive, not to forget that many of them can be automatically tuned and optimized or merged into ensembles to get better results.
 
 ````R
@@ -123,7 +123,7 @@ c("ANFIS", "avNNet", "bag", "bagEarth", "bagEarthGCV", "bartMachine",
 "svmLinear", "svmLinear2", "svmPoly", "svmRadial", "svmRadialCost", 
 "svmSpectrumString", "treebag", "widekernelpls", "WM", "xgbLinear", 
 "xgbTree", "xyf")
-```
+````
 
 ---
 
@@ -135,7 +135,7 @@ Same simple one liner, however there are models for binary and multi-class class
 require(caret)
 modNames <- unique(modelLookup()[modelLookup()$forClass,c(1)])
 length(modNames); modNames;
-```
+````
 We can also observe that many models have dual use they cover regression and classification. Again models need to be benchmarked for speed, memory, accuracy, specificity and other performance metrics.
 
 ```R
