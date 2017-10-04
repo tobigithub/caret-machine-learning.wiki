@@ -12,6 +12,8 @@ The caret package does not discriminate, functions are included no matter how sl
 
 * [Delgado paper](http://jmlr.org/papers/v15/delgado14a.html) - Do we Need Hundreds of Classifiers to Solve Real World Classification Problems? 
 
+* [DNN vs RF](http://pubs.acs.org/doi/full/10.1021/ci500747n?src=recsys) - DNNs outperform RFs in QSARs
+
 * [Classifier geometry](http://www.win-vector.com/blog/2014/12/the-geometry-of-classifiers/) - comments on Delgado paper
 
 
