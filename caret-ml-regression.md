@@ -120,21 +120,36 @@ require(caret)
 require(mlbench)
 data(BostonHousing)
  
-set.seed(123)
+
+# train tree model
+set.seed(12345)
 rpartFit <- train(BostonHousing[1:100, -c(4, 14)], 
                   BostonHousing$medv[1:100], 
                   "rpart", tuneLength = 9)
-set.seed(123)
+# train PLS model
+set.seed(12345)
 plsFit <- train(BostonHousing[1:100, -c(4, 14)], 
                 BostonHousing$medv[1:100], 
                 "pls")
- 
-predVals <- extractPrediction(list(rpartFit, plsFit), 
+
+# train cubist model    
+set.seed(12345)
+cubistFit <- train(BostonHousing[1:100, -c(4, 14)], 
+                BostonHousing$medv[1:100], 
+                "cubist")               
+
+# predict test set 
+predVals <- extractPrediction(list(rpartFit, plsFit, cubistFit), 
                               testX = BostonHousing[101:200, -c(4, 14)], 
                               testY = BostonHousing$medv[101:200], 
                               unkX = BostonHousing[201:300, -c(4, 14)])
- 
+# plot graph to compare models
 plotObsVsPred(predVals)
+
+# get RMSE and R2
+getTrainPerf(rpartFit)
+getTrainPerf(plsFit)
+getTrainPerf(cubistFit)
 
 ````
  
