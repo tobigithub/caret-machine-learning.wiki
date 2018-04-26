@@ -151,6 +151,9 @@ getTrainPerf(rpartFit)
 getTrainPerf(plsFit)
 getTrainPerf(cubistFit)
 
+# summary(rpartFit)
+# summary(plsFit)
+# summary(cubistFit)
 ````
  
 
